@@ -3,7 +3,7 @@
 
 ## O desenvolvimento de uma plataforma digital de aluguel de repúblicas surge como resposta às complexidades evidenciadas em reportagens, destacando as dificuldades enfrentadas por estudantes universitários na busca por moradia próxima às instituições de ensino. A crescente demanda por soluções eficientes é respaldada por relatos de obstáculos encontrados por esse público, reforçando a necessidade de uma plataforma que simplifique o processo de locação, otimize o tempo dos estudantes e melhore sua experiência na transição para a vida acadêmica.
 
-# Fontes:
+## Fontes:
 
-## G1 - Moradia é um dos desafios para estudantes que passam no vestibular (https://g1.globo.com/jornal-hoje/noticia/2016/01/moradia-e-um-dos-desafios-para-estudantes-que-passam-no-vestibular.html)
-## R7 - Universitários têm dificuldade para alugar imóveis em BH (https://noticias.r7.com/minas-gerais/mg-record/videos/universitarios-tem-dificuldade-para-alugar-imoveis-em-bh-09122023)
+### G1 - Moradia é um dos desafios para estudantes que passam no vestibular (https://g1.globo.com/jornal-hoje/noticia/2016/01/moradia-e-um-dos-desafios-para-estudantes-que-passam-no-vestibular.html)
+### R7 - Universitários têm dificuldade para alugar imóveis em BH (https://noticias.r7.com/minas-gerais/mg-record/videos/universitarios-tem-dificuldade-para-alugar-imoveis-em-bh-09122023)
