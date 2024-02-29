@@ -1,4 +1,9 @@
-# O nosso projeto tem como principal área de domínio o setor imobiliário e atua como uma plataforma digital de aluguel de imóveis, mas em específico republicas. Foi decidido com a intensão de facilitar os estudantes a encontrar republicas para moradia próximas às suas Instituições de Ensino, para aqueles que irão estudar em lugares que são distantes de suas casas.
+## O nosso projeto tem como principal área de domínio o setor imobiliário e atua como uma plataforma digital de aluguel de imóveis, mas específico em republicas. Foi decidido com a intensão de facilitar os estudantes a encontrar republicas para moradia próximas às suas Instituições de Ensino, para aqueles que irão estudar em lugares que são distantes de suas casas.
 
 
-# Como referência no desenvolvimento do nosso projeto, podemos utilizar sistemas de hospedagem/aluguel, como por exemplo o Quinto Andar e Airbnb.
+## O desenvolvimento de uma plataforma digital de aluguel de repúblicas surge como resposta às complexidades evidenciadas em reportagens, destacando as dificuldades enfrentadas por estudantes universitários na busca por moradia próxima às instituições de ensino. A crescente demanda por soluções eficientes é respaldada por relatos de obstáculos encontrados por esse público, reforçando a necessidade de uma plataforma que simplifique o processo de locação, otimize o tempo dos estudantes e melhore sua experiência na transição para a vida acadêmica.
+
+# Fontes:
+
+## G1 - Moradia é um dos desafios para estudantes que passam no vestibular (https://g1.globo.com/jornal-hoje/noticia/2016/01/moradia-e-um-dos-desafios-para-estudantes-que-passam-no-vestibular.html)
+## R7 - Universitários têm dificuldade para alugar imóveis em BH (https://noticias.r7.com/minas-gerais/mg-record/videos/universitarios-tem-dificuldade-para-alugar-imoveis-em-bh-09122023)
