@@ -13,10 +13,10 @@
 
 # Detalhes processos To Be
 
-| Cabeçalho 1 |  |
+| Detalhamento de Tarefa |  |
 |-------------|-------------|
-| Nome     | Item 2      |
-| Dados de entrada:      | Item 5      |
-| Detalhamento:     | Item 2      |
+| Nome     | Negociação      |
+| Dados de entrada:      | República escolhida pelo hóspede       |
+| Detalhamento:     | Nesse processo, é  realizado a negociação entre o possível hóspede com o proprietário da republica    |
 | Dados de saída:      | Item 5      |
 
