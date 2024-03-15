@@ -13,8 +13,10 @@
 
 # Detalhes processos To Be
 
-| Cabeçalho 1 | Cabeçalho 2 |
+| Cabeçalho 1 |  |
 |-------------|-------------|
-| Item 1      | Item 2      |
-| Item 4      | Item 5      |
+| Nome     | Item 2      |
+| Dados de entrada:      | Item 5      |
+| Detalhamento:     | Item 2      |
+| Dados de saída:      | Item 5      |
 
