@@ -6,3 +6,5 @@
 ![To Be -  - Página 1 (1)](https://github.com/matheus-vsm/UniHouse/assets/93658010/2ba12f26-440e-4456-bfc8-8e9606d7f6c7)
 
 ![image](https://github.com/matheus-vsm/UniHouse/assets/89606222/b89cc1dd-6fca-4fd8-9b71-6e74f6945406)
+
+![TobeNegociação - Negociação](https://github.com/matheus-vsm/UniHouse/assets/93658010/456e7ea2-6015-4216-977e-fc4d266a8811)
