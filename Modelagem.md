@@ -9,4 +9,4 @@
 
 ![TobeNegociação - Negociação](https://github.com/matheus-vsm/UniHouse/assets/93658010/456e7ea2-6015-4216-977e-fc4d266a8811)
 
-![TobeNegociação - Aprovação](https://github.com/matheus-vsm/UniHouse/assets/93658010/d0a171b6-dd14-427d-bd87-2a376968c95a)
+![_Fluxograma de estado atual_futuro - Avaliação imóvel](https://github.com/matheus-vsm/UniHouse/assets/93658010/aeb4a5f0-c96e-4dcc-9a6f-59621a47e604)
