@@ -10,3 +10,11 @@
 ![TobeNegociação - Negociação](https://github.com/matheus-vsm/UniHouse/assets/93658010/456e7ea2-6015-4216-977e-fc4d266a8811)
 
 ![_Fluxograma de estado atual_futuro - Avaliação imóvel (1)](https://github.com/matheus-vsm/UniHouse/assets/93658010/6536b2b8-223d-42f4-82dd-692e491687cd)
+
+# Detalhes processos To Be
+
+| Cabeçalho 1 | Cabeçalho 2 | Cabeçalho 3 |
+|-------------|-------------|-------------|
+| Item 1      | Item 2      | Item 3      |
+| Item 4      | Item 5      | Item 6      |
+
