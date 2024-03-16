@@ -6,4 +6,4 @@ A política de compartilhamento será por meio das Branches (ramos) separadas, o
 
 Antes de qualquer mesclagem, serão realizados testes, com o intuito de não afetar o ramo principal. 
 
-Todas as mesclagens serão commitadas, indicando que o ramo principal foi atualizado, além das descrições das suas mudanças;
+Todas as mesclagens serão commitadas, indicando que o ramo principal foi atualizado, além das descrições das suas mudanças.
