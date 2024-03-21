@@ -37,3 +37,11 @@
 | Detalhamento:     | Nesse processo, é  realizado a negociação entre o possível hóspede com o proprietário do imóvel. Haverá o contato do hóspede com o proprietário, via presencial ou online, discutindo as  regras dos locais, preços, disponibilidade do cômodo, ou seja, todas as informações necessárias para o cliente decidir entre começar a morar no imóvel ou não. Caso decida continuar, o proprietário irá mandar/entregar o contrato e, após preenchido, será atualizado no app a ocupação de mais uma pessoa no local e a pessoa poderá ocupar o local conforme for combinado.  |
 | Dados de saída:      | Novo imóvel no sistema     |
 
+
+| Detalhamento de Tarefa |  |
+|-------------|-------------|
+| Nome     | Pagamento de aluguel|
+| Dados de entrada:      | Método de pagamento escolhido pelo inquilino       |
+| Detalhamento:     | O processo inicia com o inquilino selecionando a forma de pagamento desejada para o aluguel. Com base nessa escolha, o sistema solicita ao inquilino que insira os dados necessários para o método de pagamento escolhido. Após a inserção dos dados, o sistema realiza uma transação de débito com o banco ou a entidade de pagamento correspondente. Um ponto de decisão verifica se o pagamento foi aceito. Se aceito, o processo segue para a conclusão, e o status de pagamento é atualizado no sistema. Se não, medidas adicionais devem ser tomadas, o que não está representado neste diagrama.  |
+| Dados de saída:      | Status do pagamento (aceito ou rejeitado)     |
+
