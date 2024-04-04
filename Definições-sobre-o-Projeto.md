@@ -5,7 +5,7 @@ O desenvolvimento de uma plataforma digital de aluguel de repúblicas surge como
 
 A abordagem orientada a serviços na plataforma de aluguel de repúblicas para estudantes universitários permite a criação de serviços reutilizáveis, como localização, autenticação, agendamento de visitas, pagamento e comunicação. Esses serviços podem ser desenvolvidos independentemente e integrados em várias partes da plataforma, promovendo uma arquitetura modular e flexível. Isso facilita o desenvolvimento, a manutenção e a evolução da plataforma ao longo do tempo, garantindo uma experiência consistente e de alta qualidade para os usuários, além de oferecer eficiência e escalabilidade no processo de aluguel de imóveis para estudantes universitários. 
 
-#### Fontes:
+<h3>Fontes:<h3/>
 
 G1 - Moradia é um dos desafios para estudantes que passam no vestibular (https://g1.globo.com/jornal-hoje/noticia/2016/01/moradia-e-um-dos-desafios-para-estudantes-que-passam-no-vestibular.html)
 R7 - Universitários têm dificuldade para alugar imóveis em BH (https://noticias.r7.com/minas-gerais/mg-record/videos/universitarios-tem-dificuldade-para-alugar-imoveis-em-bh-09122023)
