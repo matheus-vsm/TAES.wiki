@@ -1,30 +1,72 @@
 
 ![Casos de Uso drawio (1)](https://github.com/matheus-vsm/UniHouse/assets/81196224/5887b3c8-637f-425e-ae2a-42f5784b347f)
 
-| Detalhamento |  |
+| Identificação | CSU01 - Cadastrar Imóvel |
 |-------------|-------------|
-| Nome     | Login|
-| Dados de entrada:      | Usuário/Email e senha      |
-| Detalhamento:     | Usuário coloca seu email ou user junto com a senha e se correto adentra no sistema.|
-| Dados de saída:      | Entra na plataforma      |
+| Função: | Cadastrar Imóvel do Proprietário |
+| Atores: | Proprietário |
+| Prioridade:| Alta |
+| Pré-Condição: | Proprietário possuir um imóvel para cadastrar como uma república |
+| Pós-Condição: | Proprietário ter o seu imóvel cadastrado como uma república |
 
-| Detalhamento |  |
-|-------------|-------------|
-| Nome     | Registro|
-| Dados de entrada:      | Nome, Celular, email e senha      |
-| Detalhamento:     | Usuário preenche o registro com seus dados e em seguida, se não cadastrado, é criado no sistema.|
-| Dados de saída:      | Usuário cadastrado.      |
+#### Fluxo Principal
+    1 - O Ator acessa o setor para cadastrar seu imóvel.
+    2 - O Ator preenche as informações necessárias (como por exemplo: endereço, tamanho do imóvel, imagens, etc) e é enviado para analise.
+    3 - Os dados são tratados (normalização, tipagem, etc...).
+    4 - A base que alimenta o modelo é incrementada com os dados mais recentes.
+#### Fluxo Alternativo
+1°
+    1 - O ator verifica se tem mais dados para coleta no site especifico.
+    2 - Não possui dados mais recentes.
+***
+<br>
 
-| Detalhamento |  |
-|-------------|-------------|
-| Nome     | Dia e hora.|
-| Dados de entrada:      | Nome, Celular, email e senha      |
-| Detalhamento:     | Escolhe o dia e hora disponibilizado pelo hospedeiro e agenda.|
-| Dados de saída:      | Agenda marcada.      |
 
-| Detalhamento |  |
+
+
+
+
+
+
+| Fluxo Principal: |  |
+| Fluxo Secundário: |  |
+
+| Identificação | CSU02 - Buscar República |
 |-------------|-------------|
-| Nome     | Recebimento e arquivamento do contrato.|
-| Dados de entrada:      | Contrato do aluguel.      |
-| Detalhamento:     | O hospede e o hospedeiro fecham o contratato de aluguem e o sistema armazena e guarda esse contrato para segurança e prova de que o mesmo foi realizado.|
-| Dados de saída:      | Contrato salvo.      |
+| Função: |  |
+| Atores: |  |
+| Prioridade:|  |
+| Pré-Condição: |  |
+| Pós-Condição: |  |
+| Fluxo Principal: |  |
+| Fluxo Secundário: |  |
+
+| Identificação | CSU03 - Agendar Visita |
+|-------------|-------------|
+| Função: |  |
+| Atores: |  |
+| Prioridade:|  |
+| Pré-Condição: |  |
+| Pós-Condição: |  |
+| Fluxo Principal: |  |
+| Fluxo Secundário: |  |
+
+| Identificação | CSU04 - Realizar Negociação |
+|-------------|-------------|
+| Função: |  |
+| Atores: |  |
+| Prioridade:|  |
+| Pré-Condição: |  |
+| Pós-Condição: |  |
+| Fluxo Principal: |  |
+| Fluxo Secundário: |  |
+
+| Identificação | CSU05 - Realizar Pagamento |
+|-------------|-------------|
+| Função: |  |
+| Atores: |  |
+| Prioridade:|  |
+| Pré-Condição: |  |
+| Pós-Condição: |  |
+| Fluxo Principal: |  |
+| Fluxo Secundário: |  |
