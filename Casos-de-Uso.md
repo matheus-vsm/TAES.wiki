@@ -1,6 +1,8 @@
 
 ![Casos de Uso drawio (1)](https://github.com/matheus-vsm/UniHouse/assets/81196224/5887b3c8-637f-425e-ae2a-42f5784b347f)
 
+## Especificação Dos Casos de Usos
+
 | Identificação | CSU01 - Cadastrar Imóvel |
 |-------------|-------------|
 | Função: | Cadastrar Imóvel do Proprietário |
