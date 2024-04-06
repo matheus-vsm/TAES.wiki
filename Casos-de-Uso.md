@@ -12,61 +12,47 @@
 #### Fluxo Principal
     1 - O Ator acessa o setor para cadastrar seu imóvel.
     2 - O Ator preenche as informações necessárias (como por exemplo: endereço, tamanho do imóvel, imagens, etc) e é enviado para analise.
-    3 - Os dados são tratados (normalização, tipagem, etc...).
-    4 - A base que alimenta o modelo é incrementada com os dados mais recentes.
+    3 - Pré-analise é realizada com base nos dados preenchidos, e é marcada uma visita para verificar local.
+    4 - Agendamento é bem sucedido e o imóvel é cadastrado na plataforma.
 #### Fluxo Alternativo
-1°
-    1 - O ator verifica se tem mais dados para coleta no site especifico.
-    2 - Não possui dados mais recentes.
+    1° Caso de Fluxo Alternativo
+    2 - O Ator preenche as informações necessárias (como por exemplo: endereço, tamanho do imóvel, imagens, etc) e é enviado para analise.
+    3 - Pré-analise é realizada com base nos dados preenchidos, e e não é aprovada para cadastro na plataforma.
+
+    2° Caso de Fluxo Alternativo
+    3 - Pré-analise é realizada com base nos dados preenchidos, e e não é aprovada para cadastro na plataforma.
+    4 - Agendamento é bem sucedido porém o imóvel não é aprovado para cadastro na plataforma.
 ***
 <br>
 
-
-
-
-
-
-
-
-| Fluxo Principal: |  |
-| Fluxo Secundário: |  |
-
 | Identificação | CSU02 - Buscar República |
 |-------------|-------------|
-| Função: |  |
-| Atores: |  |
-| Prioridade:|  |
+| Função: | Localizar as repúblicas próximas da instituição de ensino referida |
+| Atores: | Hospede |
+| Prioridade:| Alta |
 | Pré-Condição: |  |
 | Pós-Condição: |  |
-| Fluxo Principal: |  |
-| Fluxo Secundário: |  |
 
 | Identificação | CSU03 - Agendar Visita |
 |-------------|-------------|
-| Função: |  |
-| Atores: |  |
-| Prioridade:|  |
+| Função: | Hospede agenda uma visita no local para verificação |
+| Atores: | Hospede |
+| Prioridade:| Alta |
 | Pré-Condição: |  |
 | Pós-Condição: |  |
-| Fluxo Principal: |  |
-| Fluxo Secundário: |  |
 
 | Identificação | CSU04 - Realizar Negociação |
 |-------------|-------------|
 | Função: |  |
-| Atores: |  |
-| Prioridade:|  |
+| Atores: | Hospede e Proprietário |
+| Prioridade:| Alta |
 | Pré-Condição: |  |
 | Pós-Condição: |  |
-| Fluxo Principal: |  |
-| Fluxo Secundário: |  |
 
 | Identificação | CSU05 - Realizar Pagamento |
 |-------------|-------------|
 | Função: |  |
-| Atores: |  |
-| Prioridade:|  |
+| Atores: | Hospede |
+| Prioridade:| Alta |
 | Pré-Condição: |  |
 | Pós-Condição: |  |
-| Fluxo Principal: |  |
-| Fluxo Secundário: |  |
