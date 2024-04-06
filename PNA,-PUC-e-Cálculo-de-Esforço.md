@@ -1,11 +1,11 @@
-## TABELA PNA E PUC 
+# TABELA PNA E PUC 
 
 ![image](https://github.com/matheus-vsm/UniHouse/assets/89606222/2f733c40-7959-4cda-a27f-d2711a33bace)
 
-# ESPECIFICAÇÃO
+## ESPECIFICAÇÃO
 
 
-## Especificação das notas - Tipos de manipulação 
+### Tipos de manipulação 
 
 | UC                 | Descrição                                                    | Categoria        |
 |--------------------|--------------------------------------------------------------|------------------|
@@ -16,7 +16,7 @@
 | Realizar Pagamento | Leitura dos dados de pagamento e atualização das vagas disponíveis | Ler e atualizar |
 
 
-## Regras de negócio:
+### Regras de negócio:
 
 | UC                 | Regras de Negócio |
 |--------------------|-------------------|
