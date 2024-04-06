@@ -43,7 +43,7 @@
 
 | Identificação | CSU04 - Realizar Negociação |
 |-------------|-------------|
-| Função: |  |
+| Função: | Adicionar uma proposta para aluguel da república |
 | Atores: | Hospede e Proprietário |
 | Prioridade:| Alta |
 | Pré-Condição: |  |
@@ -51,7 +51,7 @@
 
 | Identificação | CSU05 - Realizar Pagamento |
 |-------------|-------------|
-| Função: |  |
+| Função: | Realizar o Pagamento do aluguel da república |
 | Atores: | Hospede |
 | Prioridade:| Alta |
 | Pré-Condição: |  |
