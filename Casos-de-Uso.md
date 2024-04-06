@@ -32,29 +32,29 @@
 | Função: | Localizar as repúblicas próximas da instituição de ensino referida |
 | Atores: | Hospede |
 | Prioridade:| Alta |
-| Pré-Condição: |  |
-| Pós-Condição: |  |
+| Pré-Condição: | Estar matriculado em uma instituição de ensino para fazer a busca da república |
+| Pós-Condição: | Encontrar e se interessar por uma república próxima de sua instituição |
 
 | Identificação | CSU03 - Agendar Visita |
 |-------------|-------------|
 | Função: | Hospede agenda uma visita no local para verificação |
 | Atores: | Hospede |
 | Prioridade:| Alta |
-| Pré-Condição: |  |
-| Pós-Condição: |  |
+| Pré-Condição: | Ter encontrado uma república de interesse |
+| Pós-Condição: | Ter um dia marcado para visitar essa república |
 
 | Identificação | CSU04 - Realizar Negociação |
 |-------------|-------------|
 | Função: | Adicionar uma proposta para aluguel da república |
 | Atores: | Hospede e Proprietário |
 | Prioridade:| Alta |
-| Pré-Condição: |  |
-| Pós-Condição: |  |
+| Pré-Condição: | Ter realizado uma visita na república e ter gostado do local e já ter o interesse de aluga-la |
+| Pós-Condição: | Atores terem entrado em um acordo para o pagamento do aluguel |
 
 | Identificação | CSU05 - Realizar Pagamento |
 |-------------|-------------|
 | Função: | Realizar o Pagamento do aluguel da república |
 | Atores: | Hospede |
 | Prioridade:| Alta |
-| Pré-Condição: |  |
-| Pós-Condição: |  |
+| Pré-Condição: | Ter um valor estabelecido pela negociação |
+| Pós-Condição: | Ter sua república alugada |
