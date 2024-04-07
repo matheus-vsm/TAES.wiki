@@ -9,10 +9,10 @@
 | UC                 | Regras de Negócio |
 |--------------------|-------------------|
 | Cadastrar Imóvel   | - Devido à necessidade de o proprietário utilizar uma interface gráfica para inserir informações detalhadas e gerenciar o anúncio do imóvel, o que inclui lidar com critérios de elegibilidade e verificação. |
-| Busca República    | - . |
-| Agendar Visita     | - . |
-| Realizar Negociação | - . |
-| Realizar Pagamento | - . |
+| Busca República    | - O usuário realiza buscas utilizando filtros em uma interface e acessa detalhes completos dos imóveis. |
+| Agendar Visita     | - Envolve a coordenação entre o potencial inquilino e o proprietário para definir horários disponíveis e confirmar agendamentos, tudo por meio de uma interface. |
+| Realizar Negociação | - Compreende a discussão e a definição de termos contratuais entre o hóspede e o proprietário, além da geração de contratos através de uma interface gráfica. |
+| Realizar Pagamento | - O usuário deve selecionar métodos de pagamento, inserir informações de pagamento e receber confirmações de transação, o que envolve uma série de etapas interativas. |
 
 ### Regras de negócio:
 
@@ -28,11 +28,11 @@
 
 | UC                 | Regras de Negócio |
 |--------------------|-------------------|
-| Cadastrar Imóvel   | - . |
-| Busca República    | - . |
-| Agendar Visita     | - . |
-| Realizar Negociação | - . |
-| Realizar Pagamento | - . |
+| Cadastrar Imóvel   | - Há múltiplas entidades envolvidas: o proprietário, o imóvel, e o sistema de cadastro e verificação. |
+| Busca República    | - Devido à interação com os imóveis e os critérios de busca do estudante, necessitando de processamento de informações detalhadas. |
+| Agendar Visita     | - Conecta o inquilino, o proprietário e o sistema de agendamento. |
+| Realizar Negociação | - A negociação envolve o proprietário, o hóspede e o sistema de contratos. |
+| Realizar Pagamento | - O método de pagamento e as políticas de atraso. |
 
 ### Tipos de manipulação:
 
