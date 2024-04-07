@@ -18,14 +18,11 @@
     4 - Agendamento é bem sucedido e o imóvel é cadastrado na plataforma.
 
 #### 1° Caso de Fluxo Alternativo
-    1 - O Ator acessa o setor para cadastrar seu imóvel.
     2 - O Ator preenche as informações necessárias (como por exemplo: endereço, tamanho do imóvel, imagens, etc) e é enviado para analise.
     3 - Pré-analise é realizada com base nos dados preenchidos, e e não é aprovada para cadastro na plataforma.
 
 #### 2° Caso de Fluxo Alternativo
-    1 - O Ator acessa o setor para cadastrar seu imóvel.
-    2 - O Ator preenche as informações necessárias (como por exemplo: endereço, tamanho do imóvel, imagens, etc) e é enviado para analise.
-    3 - Pré-analise é realizada com base nos dados preenchidos, e e não é aprovada para cadastro na plataforma.
+    3 - Pré-analise é realizada com base nos dados preenchidos, e é marcada uma visita para verificar local.
     4 - Agendamento é bem sucedido porém o imóvel não é aprovado para cadastro na plataforma.
 ***
 <br>
@@ -42,6 +39,7 @@
     1 - O Hóspede seleciona sua instituição no mapa.
     2 - É retornado para ele uma lista com as repúblicas mais próximas.
     3 - O Hóspede seleciona a república mais adequada para ele.
+
 #### 1° Caso de Fluxo Alternativo
     1 - O Hóspede seleciona sua instituição no mapa.
     2 - Não possui nenhuma república próxima.
@@ -60,6 +58,7 @@
     1 - O Hóspede consulta o dia e horário disponível.
     2 - O Hóspede seleciona o momento disponível que deseja.
     3 - A visita é marcada.
+
 #### 1° Caso de Fluxo Alternativo
     1 - O Hóspede consulta o dia e horário disponível.
     2 - Não possui data disponível.
@@ -81,6 +80,7 @@
     3 - O Proprietário gera o contrato.
     4 - O Proprietário envia o contrato para o Hóspede.
     5 - O Hóspede assina o contrato.
+
 #### 1° Caso de Fluxo Alternativo
     1 - O Proprietário apresenta um preço base para o Hóspede. 
     2 - O Hóspede não aceita o preço base.
@@ -94,7 +94,7 @@
     1 - O Proprietário apresenta um preço base para o Hóspede. 
     2 - O Hóspede não aceita o preço base.
     3 - O Hóspede e o Proprietário discutem sobre o valor mais adequado para ambos os lados.
-    4 - O Hóspede e o Proprietário não entram em um consenso.
+    4 - O Hóspede e o Proprietário não entram em um consenso e o contrato não é assinado.
     
 ***
 <br>
@@ -111,8 +111,8 @@
     1 - O Hóspede escolhe a forma de pagamento.
     2 - O Hóspede insere os dados solicitados para pagamento.
     3 - O aluguel é pago.
+
 #### 1° Caso de Fluxo Alternativo
-    1 - O Hóspede escolhe a forma de pagamento.
     2 - O Hóspede insere os dados solicitados para pagamento.
     3 - Os dados inseridos não são aceitos. 
 ***
