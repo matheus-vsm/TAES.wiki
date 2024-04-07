@@ -76,9 +76,14 @@
 | Pós-Condição: | Atores terem entrado em um acordo para o pagamento do aluguel |
 
 #### Fluxo Principal
-    1 - 
+    1 - O Proprietário apresenta um preço base para o Hóspede.
+    2 - O Hóspede aceita o valor.
+    3 - O Proprietário gera o contrato.
+    4 - O Proprietário envia o contrato para o Hóspede.
+    5 - O Hóspede assina o contrato.
 #### 1° Caso de Fluxo Alternativo
-    1 - 
+    1 - O Proprietário apresenta um preço base para o Hóspede. 
+    2 - O Hóspede não aceita o preço base.
 ***
 <br>
 
