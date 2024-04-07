@@ -8,7 +8,7 @@
 
 | UC                 | Regras de Negócio |
 |--------------------|-------------------|
-| Cadastrar Imóvel   | - . |
+| Cadastrar Imóvel   | - Devido à necessidade de o proprietário utilizar uma interface gráfica para inserir informações detalhadas e gerenciar o anúncio do imóvel, o que inclui lidar com critérios de elegibilidade e verificação. |
 | Busca República    | - . |
 | Agendar Visita     | - . |
 | Realizar Negociação | - . |
