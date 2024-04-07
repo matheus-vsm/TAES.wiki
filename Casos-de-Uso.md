@@ -84,6 +84,18 @@
 #### 1° Caso de Fluxo Alternativo
     1 - O Proprietário apresenta um preço base para o Hóspede. 
     2 - O Hóspede não aceita o preço base.
+    3 - O Hóspede e o Proprietário discutem sobre o valor mais adequado para ambos os lados.
+    4 - O Hóspede e o Proprietário entram em um consenso.
+    5 - O Proprietário gera o contrato.
+    6 - O Proprietário envia o contrato para o Hóspede.
+    7 - O Hóspede assina o contrato.
+
+#### 2° Caso de Fluxo Alternativo
+    1 - O Proprietário apresenta um preço base para o Hóspede. 
+    2 - O Hóspede não aceita o preço base.
+    3 - O Hóspede e o Proprietário discutem sobre o valor mais adequado para ambos os lados.
+    4 - O Hóspede e o Proprietário não entram em um consenso.
+    
 ***
 <br>
 
