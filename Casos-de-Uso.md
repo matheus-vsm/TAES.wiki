@@ -56,6 +56,13 @@
 | Pré-Condição: | Ter encontrado uma república de interesse |
 | Pós-Condição: | Ter um dia marcado para visitar essa república |
 
+#### Fluxo Principal
+    1 - 
+#### 1° Caso de Fluxo Alternativo
+    1 - 
+***
+<br>
+
 | Identificação | CSU04 - Realizar Negociação |
 |-------------|-------------|
 | Função: | Adicionar uma proposta para aluguel da república |
@@ -64,6 +71,13 @@
 | Pré-Condição: | Ter realizado uma visita na república e ter gostado do local e já ter o interesse de aluga-la |
 | Pós-Condição: | Atores terem entrado em um acordo para o pagamento do aluguel |
 
+#### Fluxo Principal
+    1 - 
+#### 1° Caso de Fluxo Alternativo
+    1 - 
+***
+<br>
+
 | Identificação | CSU05 - Realizar Pagamento |
 |-------------|-------------|
 | Função: | Realizar o Pagamento do aluguel da república |
@@ -71,3 +85,10 @@
 | Prioridade:| Alta |
 | Pré-Condição: | Ter um valor estabelecido pela negociação |
 | Pós-Condição: | Ter sua república alugada |
+
+#### Fluxo Principal
+    1 - 
+#### 1° Caso de Fluxo Alternativo
+    1 - 
+***
+<br>
