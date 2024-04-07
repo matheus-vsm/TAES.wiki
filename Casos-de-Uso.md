@@ -57,9 +57,13 @@
 | Pós-Condição: | Ter um dia marcado para visitar essa república |
 
 #### Fluxo Principal
-    1 - 
+    1 - O Hóspede consulta o dia e horário disponível.
+    2 - O Hóspede seleciona o momento disponível que deseja.
+    3 - A visita é marcada.
 #### 1° Caso de Fluxo Alternativo
-    1 - 
+    1 - O Hóspede consulta o dia e horário disponível.
+    2 - Não possui data disponível.
+   
 ***
 <br>
 
