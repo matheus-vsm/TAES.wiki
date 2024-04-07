@@ -7,7 +7,7 @@
 
 ### Tipo de Interação:
 
-| UC                 | Regras de Negócio |
+| UC                 | Tipo de Interação |
 |--------------------|-------------------|
 | Cadastrar Imóvel   | - Devido à necessidade de o proprietário utilizar uma interface gráfica para inserir informações detalhadas e gerenciar o anúncio do imóvel, o que inclui lidar com critérios de elegibilidade e verificação. |
 | Busca República    | - O usuário realiza buscas utilizando filtros em uma interface e acessa detalhes completos dos imóveis. |
@@ -27,7 +27,7 @@
 
 ### Entidades:
 
-| UC                 | Regras de Negócio |
+| UC                 | Entidades |
 |--------------------|-------------------|
 | Cadastrar Imóvel   | - Há múltiplas entidades envolvidas: o proprietário, o imóvel, e o sistema de cadastro e verificação. |
 | Busca República    | - Devido à interação com os imóveis e os critérios de busca do estudante, necessitando de processamento de informações detalhadas. |
