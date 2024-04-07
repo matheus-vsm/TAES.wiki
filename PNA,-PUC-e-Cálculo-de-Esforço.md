@@ -4,17 +4,15 @@
 
 ## ESPECIFICAÇÃO
 
+### Tipo de Interação:
 
-### Tipos de manipulação 
-
-| UC                 | Descrição                                                    | Categoria        |
-|--------------------|--------------------------------------------------------------|------------------|
-| Cadastrar Imóvel   | Criar/Cadastrar imóvel no aplicativo                          | Criar            |
-| Busca República    | Ler/buscar repúblicas próximas                               | Ler              |
-| Agendar Visita     | Leitura de horários disponíveis e atualização dos horários de visitas | Ler e atualizar |
-| Realizar Negociação | Leitura de dados dos imóveis, proprietário e hóspede          | Ler              |
-| Realizar Pagamento | Leitura dos dados de pagamento e atualização das vagas disponíveis | Ler e atualizar |
-
+| UC                 | Regras de Negócio |
+|--------------------|-------------------|
+| Cadastrar Imóvel   | - . |
+| Busca República    | - . |
+| Agendar Visita     | - . |
+| Realizar Negociação | - . |
+| Realizar Pagamento | - . |
 
 ### Regras de negócio:
 
@@ -26,11 +24,30 @@
 | Realizar Negociação | - Preço pré-estabelecido: Proprietário deve ter um preço base.<br>- Propostas de Aluguel: Permitir propostas do hóspede.<br>- Conclusão da Negociação: Negociação concluída com acordo e geração de contrato. |
 | Realizar Pagamento | - Métodos de Pagamento: Oferecer métodos seguros e confiáveis.<br>- Confirmação de Pagamento: Gerar confirmação de recebimento.<br>- Política de Atraso de Pagamento: Notificação e penalidades para o devedor. |
 
+### Entidades:
+
+| UC                 | Regras de Negócio |
+|--------------------|-------------------|
+| Cadastrar Imóvel   | - . |
+| Busca República    | - . |
+| Agendar Visita     | - . |
+| Realizar Negociação | - . |
+| Realizar Pagamento | - . |
+
+### Tipos de manipulação:
+
+| UC                 | Descrição                                                    | Categoria        |
+|--------------------|--------------------------------------------------------------|------------------|
+| Cadastrar Imóvel   | Criar/Cadastrar imóvel no aplicativo                          | Criar            |
+| Busca República    | Ler/buscar repúblicas próximas                               | Ler              |
+| Agendar Visita     | Leitura de horários disponíveis e atualização dos horários de visitas | Ler e atualizar |
+| Realizar Negociação | Leitura de dados dos imóveis, proprietário e hóspede          | Ler              |
+| Realizar Pagamento | Leitura dos dados de pagamento e atualização das vagas disponíveis | Ler e atualizar |
 
 
 ## Calculo de Esforço
 
-Esforço Total (horas-homem): 550 horas
-Prazo (dias úteis): Aproximadamente 13.75 dias úteis
-Custo Total ($): $38,500.00
-Isso leva em consideração uma equipe de 5 membros trabalhando 8 horas por dia e um valor de $70 por hora de trabalho.
+* Esforço Total: 550 horas
+* Prazo (dias úteis): 14 dias úteis
+* Custo Total ($): 8,500.00
+* Isso leva em consideração uma equipe de 5 membros trabalhando 8 horas por dia e um valor de 70$ por hora de trabalho.
