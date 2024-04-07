@@ -87,8 +87,12 @@
 | Pós-Condição: | Ter sua república alugada |
 
 #### Fluxo Principal
-    1 - 
+    1 - O Hóspede escolhe a forma de pagamento.
+    2 - O Hóspede insere os dados solicitados para pagamento.
+    3 - O aluguel é pago.
 #### 1° Caso de Fluxo Alternativo
-    1 - 
+    1 - O Hóspede escolhe a forma de pagamento.
+    2 - O Hóspede insere os dados solicitados para pagamento.
+    3 - Os dados inseridos não são aceitos. 
 ***
 <br>
