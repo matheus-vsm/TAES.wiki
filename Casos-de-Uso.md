@@ -16,12 +16,15 @@
     2 - O Ator preenche as informações necessárias (como por exemplo: endereço, tamanho do imóvel, imagens, etc) e é enviado para analise.
     3 - Pré-analise é realizada com base nos dados preenchidos, e é marcada uma visita para verificar local.
     4 - Agendamento é bem sucedido e o imóvel é cadastrado na plataforma.
-#### Fluxo Alternativo
-    1° Caso de Fluxo Alternativo
+
+#### 1° Caso de Fluxo Alternativo
+    1 - O Ator acessa o setor para cadastrar seu imóvel.
     2 - O Ator preenche as informações necessárias (como por exemplo: endereço, tamanho do imóvel, imagens, etc) e é enviado para analise.
     3 - Pré-analise é realizada com base nos dados preenchidos, e e não é aprovada para cadastro na plataforma.
 
-    2° Caso de Fluxo Alternativo
+#### 2° Caso de Fluxo Alternativo
+    1 - O Ator acessa o setor para cadastrar seu imóvel.
+    2 - O Ator preenche as informações necessárias (como por exemplo: endereço, tamanho do imóvel, imagens, etc) e é enviado para analise.
     3 - Pré-analise é realizada com base nos dados preenchidos, e e não é aprovada para cadastro na plataforma.
     4 - Agendamento é bem sucedido porém o imóvel não é aprovado para cadastro na plataforma.
 ***
@@ -30,15 +33,25 @@
 | Identificação | CSU02 - Buscar República |
 |-------------|-------------|
 | Função: | Localizar as repúblicas próximas da instituição de ensino referida |
-| Atores: | Hospede |
+| Atores: | Hóspede |
 | Prioridade:| Alta |
 | Pré-Condição: | Estar matriculado em uma instituição de ensino para fazer a busca da república |
 | Pós-Condição: | Encontrar e se interessar por uma república próxima de sua instituição |
 
+#### Fluxo Principal
+    1 - O Hóspede seleciona sua instituição no mapa.
+    2 - É retornado para ele uma lista com as repúblicas mais próximas.
+    3 - O Hóspede seleciona a república mais adequada para ele.
+#### 1° Caso de Fluxo Alternativo
+    1 - O Hóspede seleciona sua instituição no mapa.
+    2 - Não possui nenhuma república próxima.
+***
+<br>
+
 | Identificação | CSU03 - Agendar Visita |
 |-------------|-------------|
-| Função: | Hospede agenda uma visita no local para verificação |
-| Atores: | Hospede |
+| Função: | Hóspede agenda uma visita no local para verificação |
+| Atores: | Hóspede |
 | Prioridade:| Alta |
 | Pré-Condição: | Ter encontrado uma república de interesse |
 | Pós-Condição: | Ter um dia marcado para visitar essa república |
@@ -46,7 +59,7 @@
 | Identificação | CSU04 - Realizar Negociação |
 |-------------|-------------|
 | Função: | Adicionar uma proposta para aluguel da república |
-| Atores: | Hospede e Proprietário |
+| Atores: | Hóspede e Proprietário |
 | Prioridade:| Alta |
 | Pré-Condição: | Ter realizado uma visita na república e ter gostado do local e já ter o interesse de aluga-la |
 | Pós-Condição: | Atores terem entrado em um acordo para o pagamento do aluguel |
@@ -54,7 +67,7 @@
 | Identificação | CSU05 - Realizar Pagamento |
 |-------------|-------------|
 | Função: | Realizar o Pagamento do aluguel da república |
-| Atores: | Hospede |
+| Atores: | Hóspede |
 | Prioridade:| Alta |
 | Pré-Condição: | Ter um valor estabelecido pela negociação |
 | Pós-Condição: | Ter sua república alugada |
