@@ -81,10 +81,10 @@
 #### Detalhamento
 |  |  |
 |-------------|-------------|
-| Nome: | |
-| Dados de entrada: | |
-| Detalhamento: | |
-| Dados de saída: | |
+| Nome: | Cadastra Imóvel |
+| Dados de entrada: |  Informações do imóvel fornecidas pelo proprietário, incluindo localização, tamanho, número de quartos, comodidades, fotos, preço, entre outros. |
+| Detalhamento: | O processo pelo qual o proprietário insere as informações do imóvel no sistema. Sendo o preenchimento de um formulário online e o upload de imagens. |
+| Dados de saída: | Imóvel cadastrado no sistema, pronto para ser avaliado. |
 
 |  |  |
 |-------------|-------------|
