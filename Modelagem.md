@@ -2,13 +2,11 @@
 ![AS IS (1)](https://github.com/matheus-vsm/UniHouse/assets/65474084/1beb23d6-35bd-4abc-97f9-450fb690377a)
 
 # To Be
-![To Be -  - Página 1 (1)](https://github.com/matheus-vsm/UniHouse/assets/93658010/2ba12f26-440e-4456-bfc8-8e9606d7f6c7)
+![Buscar República](https://github.com/matheus-vsm/UniHouse/assets/65474084/b2519687-e71c-49bd-8916-ce631065c0cd)
 
-![image](https://github.com/matheus-vsm/UniHouse/assets/89606222/b89cc1dd-6fca-4fd8-9b71-6e74f6945406)
+![Cadastrar Imóvel](https://github.com/matheus-vsm/UniHouse/assets/65474084/3f9e3806-447e-4f31-a022-e5ca0135c746)
 
-![TobeNegociação - Negociação](https://github.com/matheus-vsm/UniHouse/assets/93658010/456e7ea2-6015-4216-977e-fc4d266a8811)
-
-![_Fluxograma de estado atual_futuro - Avaliação imóvel (1)](https://github.com/matheus-vsm/UniHouse/assets/93658010/6536b2b8-223d-42f4-82dd-692e491687cd)
+![Pagamento de aluguel](https://github.com/matheus-vsm/UniHouse/assets/65474084/7e73d01f-5702-473b-b19d-84db1c3efe84)
 
 # Detalhes processos To Be
 
