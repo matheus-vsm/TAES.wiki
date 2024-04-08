@@ -19,30 +19,30 @@
 |                     |                                              |
 |---------------------|-------------------------------------------|
 | Nome:               | Avalia Imóvel Cadastrado                               |
-| Dados de entrada:   | Imóvel cadastrado com informações e imagens            |
+| Dados de entrada:   | Imóvel cadastrado com informações e imagens.            |
 | Detalhamento:       | Uma análise crítica do imóvel é feita para determinar se ele atende aos padrões e requisitos do serviço. Envolve a verificação de qualidade, segurança, localização e adequação do preço.                   |
-| Dados de saída:     | Decisão de aprovação ou reprovação do imóvel, junto com feedback           |
+| Dados de saída:     | Decisão de aprovação ou reprovação do imóvel, junto com feedback.           |
 
-|  |  |
-|-------------|-------------|
-| Nome: | |
-| Dados de entrada: | |
-| Detalhamento: | |
-| Dados de saída: | |
+|                     | |
+|---------------------|----------------------------------------|
+| Nome:               | Atualiza Repúblicas Disponíveis.                                  |
+| Dados de entrada:   | Decisão de aprovação do imóvel.                                   |
+| Detalhamento:       | Se o imóvel é aprovado, ele é adicionado à lista de repúblicas disponíveis no sistema. Atualizando o banco de dados.      |
+| Dados de saída:     | Lista atualizada de repúblicas disponíveis.                       |
 
-|  |  |
-|-------------|-------------|
-| Nome: | |
-| Dados de entrada: | |
-| Detalhamento: | |
-| Dados de saída: | |
+|                     ||
+|---------------------|-------------------------------------------------|
+| Nome:               | Monta e Envia Avaliação                                                     |
+| Dados de entrada:   |  Informações do imóvel, decisão e talvez razões para reprovação.                              |
+| Detalhamento:       | Preparação de um relatório de feedback que é enviado ao proprietário, informando sobre o resultado da avaliação.                           |
+| Dados de saída:     | Feedback ou relatório de avaliação enviado ao proprietário.|
 
-|  |  |
-|-------------|-------------|
-| Nome: | |
-| Dados de entrada: | |
-| Detalhamento: | |
-| Dados de saída: | |
+|                     ||
+|---------------------|----------------------------------|
+| Nome:               | Recebe Avaliação                                        |
+| Dados de entrada:   | Feedback ou relatório de avaliação do imóvel.            |
+| Detalhamento:       | O hospedeiro recebe a avaliação do seu imóvel. Se a avaliação for negativa, o hospedeiro pode precisar tomar medidas para atender às exigências antes de uma nova avaliação.           |
+| Dados de saída:     | |
 
 ***
 ### Diagrama - Busca República
