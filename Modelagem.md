@@ -1,10 +1,10 @@
-# Diagrama As Is
+# Diagrama - As Is
 ![AS IS](https://github.com/matheus-vsm/UniHouse/assets/65474084/36590286-f7f8-4f4f-8412-a69d66d55fbc)
 
-# Diagramas To Be
+# Diagramas - To Be
 
 
-### Diagrama Busca República
+### Diagrama - Busca República
 
 ![Buscar República](https://github.com/matheus-vsm/UniHouse/assets/65474084/d125d5bb-9902-49b7-91d0-0694df163cf2)
 
@@ -32,7 +32,7 @@
 
 ***
 
-### Diagrama Pagamento de aluguel
+### Diagrama - Pagamento de Aluguel
 
 ![Pagamento de aluguel](https://github.com/matheus-vsm/UniHouse/assets/65474084/68adabee-eaca-4dd0-bdfe-5bc4b7f4e2c2)
 
@@ -74,7 +74,7 @@
 
 ***
 
-### Diagrama Cadastrar Imóvel
+### Diagrama - Cadastrar Imóvel
 
 ![Cadastrar Imóvel](https://github.com/matheus-vsm/UniHouse/assets/65474084/0ff967c0-6ab9-4157-893e-7bd85a7f2a4a)
 
@@ -116,7 +116,7 @@
 
 ***
 
-### Diagrama Agendar visita
+### Diagrama - Agendar Visita
 
 ![Agendar Visita](https://github.com/matheus-vsm/UniHouse/assets/65474084/18101197-9bdb-4d80-a89d-c9d68790c997)
 
@@ -151,9 +151,9 @@
 
 ***
 
-### Diagrama Negociação
+### Diagrama - Negociação
 
-![Negociação (1)](https://github.com/matheus-vsm/UniHouse/assets/65474084/5900be78-2fa5-47b1-9ebd-b21785dea72c)
+![Negociação drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/4d88cc28-fdd2-4ce8-9345-6307fa9ffab1)
 
 #### Detalhamento
 |  |  |
