@@ -10,6 +10,8 @@
 
 ![Agendar Visita](https://github.com/matheus-vsm/UniHouse/assets/65474084/18101197-9bdb-4d80-a89d-c9d68790c997)
 
+![Negociação](https://github.com/matheus-vsm/UniHouse/assets/65474084/29769723-58e7-48de-add6-9b8d7e68bc4d)
+
 # Detalhes processos To Be
 
 
