@@ -1,78 +1,8 @@
 # Diagrama - As Is
 ![AS IS](https://github.com/matheus-vsm/UniHouse/assets/65474084/36590286-f7f8-4f4f-8412-a69d66d55fbc)
 
+***
 # Diagramas - To Be
-
-
-### Diagrama - Busca República
-
-![Buscar República](https://github.com/matheus-vsm/UniHouse/assets/65474084/d125d5bb-9902-49b7-91d0-0694df163cf2)
-
-#### Detalhamento
-|  |  |
-|-------------|-------------|
-| Nome: | Seleciona Instituição pelo mapa |
-| Dados de entrada: | Acesso ao mapa pelo aplicativo. |
-| Detalhamento: | O usuário acessa o mapa interativo no aplicativo e pesquisa a sua instituição. |
-| Dados de saída: | Retorna a instituição selecionada.|
-
-|  |  |
-|-------------|-------------|
-| Nome: | Verifica Repúblicas próximas |
-| Dados de entrada: | Instituição selecionada pelo Hóspede. |
-| Detalhamento: | O sistema ou o usuário verifica a lista de repúblicas próximas à instituição selecionada e determina as opções disponíveis para escolha.|
-| Dados de saída: | Lista de repúblicas próximas à instituição.|
-
-|  |  |
-|-------------|-------------|
-| Nome: | Seleciona República adequada |
-| Dados de entrada: | Opções de repúblicas disponíveis. |
-| Detalhamento: | O usuário analisa as opções de repúblicas disponíveis, considerando fatores como localização, preço, avaliações e disponibilidade, para então escolher a mais adequada às suas necessidades. |
-| Dados de saída: | República escolhida. |
-
-***
-
-### Diagrama - Pagamento de Aluguel
-
-![Pagamento de aluguel](https://github.com/matheus-vsm/UniHouse/assets/65474084/68adabee-eaca-4dd0-bdfe-5bc4b7f4e2c2)
-
-#### Detalhamento
-|  |  |
-|-------------|-------------|
-| Nome: | Escolhe forma de pagamento |
-| Dados de entrada: | Opções disponíveis de pagamento. |
-| Detalhamento: | O usuário seleciona a forma de pagamento para o aluguel dentre as opções fornecidas pelo sistema. |
-| Dados de saída: | Forma de pagamento escolhida pelo usuário. |
-
-|  |  |
-|-------------|-------------|
-| Nome: | Solicita dados |
-| Dados de entrada: | Forma de pagamento escolhida. |
-| Detalhamento: | O sistema solicita ao usuário que insira as informações necessárias para processar o pagamento conforme a forma escolhida. |
-| Dados de saída: | Dados necessários para efetuar o pagamento. |
-
-|  |  |
-|-------------|-------------|
-| Nome: | Insere dados de pagamento |
-| Dados de entrada: | Dados solicitados pelo sistema. |
-| Detalhamento: | O usuário preenche os campos requeridos com as informações de pagamento. |
-| Dados de saída: | Dados de pagamento preenchidos pelo usuário. |
-
-|  |  |
-|-------------|-------------|
-| Nome: | Realiza débito com o banco |
-| Dados de entrada: | Dados de pagamento confirmados pelo usuário. |
-| Detalhamento: | Com as informações fornecidas, o sistema inicia o processo de pagamento junto à instituição financeira responsável. |
-| Dados de saída: | Confirmação de transação bancária iniciada. |
-
-|  |  |
-|-------------|-------------|
-| Nome: | Pagamento aceito |
-| Dados de entrada: | Confirmação da instituição financeira. |
-| Detalhamento: | O sistema aguarda a resposta da instituição financeira. Se o pagamento for bem-sucedido e confirmado pelo banco, o processo é concluído. Se houver um erro ou recusa, o usuário será solicitado a inserir novamente os dados ou escolher outra forma de pagamento. |
-| Dados de saída: | Status do pagamento como aceito ou recusado. |
-
-***
 
 ### Diagrama - Cadastrar Imóvel
 
@@ -115,7 +45,33 @@
 | Dados de saída: | |
 
 ***
+### Diagrama - Busca República
 
+![Buscar República](https://github.com/matheus-vsm/UniHouse/assets/65474084/d125d5bb-9902-49b7-91d0-0694df163cf2)
+
+#### Detalhamento
+|  |  |
+|-------------|-------------|
+| Nome: | Seleciona Instituição pelo mapa |
+| Dados de entrada: | Acesso ao mapa pelo aplicativo. |
+| Detalhamento: | O usuário acessa o mapa interativo no aplicativo e pesquisa a sua instituição. |
+| Dados de saída: | Retorna a instituição selecionada.|
+
+|  |  |
+|-------------|-------------|
+| Nome: | Verifica Repúblicas próximas |
+| Dados de entrada: | Instituição selecionada pelo Hóspede. |
+| Detalhamento: | O sistema ou o usuário verifica a lista de repúblicas próximas à instituição selecionada e determina as opções disponíveis para escolha.|
+| Dados de saída: | Lista de repúblicas próximas à instituição.|
+
+|  |  |
+|-------------|-------------|
+| Nome: | Seleciona República adequada |
+| Dados de entrada: | Opções de repúblicas disponíveis. |
+| Detalhamento: | O usuário analisa as opções de repúblicas disponíveis, considerando fatores como localização, preço, avaliações e disponibilidade, para então escolher a mais adequada às suas necessidades. |
+| Dados de saída: | República escolhida. |
+
+***
 ### Diagrama - Agendar Visita
 
 ![Agendar Visita](https://github.com/matheus-vsm/UniHouse/assets/65474084/18101197-9bdb-4d80-a89d-c9d68790c997)
@@ -150,7 +106,6 @@
 | Dados de saída: | |
 
 ***
-
 ### Diagrama - Negociação
 
 ![Negociação drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/4d88cc28-fdd2-4ce8-9345-6307fa9ffab1)
@@ -178,5 +133,43 @@
 | Dados de saída: | |
 
 
+***
+### Diagrama - Pagamento de Aluguel
 
+![Pagamento de aluguel](https://github.com/matheus-vsm/UniHouse/assets/65474084/68adabee-eaca-4dd0-bdfe-5bc4b7f4e2c2)
 
+#### Detalhamento
+|  |  |
+|-------------|-------------|
+| Nome: | Escolhe forma de pagamento |
+| Dados de entrada: | Opções disponíveis de pagamento. |
+| Detalhamento: | O usuário seleciona a forma de pagamento para o aluguel dentre as opções fornecidas pelo sistema. |
+| Dados de saída: | Forma de pagamento escolhida pelo usuário. |
+
+|  |  |
+|-------------|-------------|
+| Nome: | Solicita dados |
+| Dados de entrada: | Forma de pagamento escolhida. |
+| Detalhamento: | O sistema solicita ao usuário que insira as informações necessárias para processar o pagamento conforme a forma escolhida. |
+| Dados de saída: | Dados necessários para efetuar o pagamento. |
+
+|  |  |
+|-------------|-------------|
+| Nome: | Insere dados de pagamento |
+| Dados de entrada: | Dados solicitados pelo sistema. |
+| Detalhamento: | O usuário preenche os campos requeridos com as informações de pagamento. |
+| Dados de saída: | Dados de pagamento preenchidos pelo usuário. |
+
+|  |  |
+|-------------|-------------|
+| Nome: | Realiza débito com o banco |
+| Dados de entrada: | Dados de pagamento confirmados pelo usuário. |
+| Detalhamento: | Com as informações fornecidas, o sistema inicia o processo de pagamento junto à instituição financeira responsável. |
+| Dados de saída: | Confirmação de transação bancária iniciada. |
+
+|  |  |
+|-------------|-------------|
+| Nome: | Pagamento aceito |
+| Dados de entrada: | Confirmação da instituição financeira. |
+| Detalhamento: | O sistema aguarda a resposta da instituição financeira. Se o pagamento for bem-sucedido e confirmado pelo banco, o processo é concluído. Se houver um erro ou recusa, o usuário será solicitado a inserir novamente os dados ou escolher outra forma de pagamento. |
+| Dados de saída: | Status do pagamento como aceito ou recusado. |
