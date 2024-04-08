@@ -77,33 +77,33 @@
 ![Agendar Visita](https://github.com/matheus-vsm/UniHouse/assets/65474084/18101197-9bdb-4d80-a89d-c9d68790c997)
 
 #### Detalhamento
-|  |  |
-|-------------|-------------|
-| Nome: | |
-| Dados de entrada: | |
-| Detalhamento: | |
-| Dados de saída: | |
+|                     ||
+|---------------------|-------------------------------------|
+| Nome:               | Retorna a agenda com os horários disponíveis do proprietário       |
+| Dados de entrada:   | Pedido do hospedeiro para agendar uma visita                       |
+| Detalhamento:       | Busca no banco de dados a agenda do proprietário e retorna os horários disponíveis |
+| Dados de saída:     | Agenda com horários disponíveis para agendamento da visita         |
 
-|  |  |
-|-------------|-------------|
-| Nome: | |
-| Dados de entrada: | |
-| Detalhamento: | |
-| Dados de saída: | |
+|                     ||
+|---------------------|----------------------------------------|
+| Nome:               | Seleciona algum horário disponível na agenda                   |
+| Dados de entrada:   | Agenda com horários disponíveis                               |
+| Detalhamento:       | O hóspede escolhe e reserva um horário da tabela de disponibilidade para visitar o imóvel|
+| Dados de saída:     | Horário reservado para a visita                               |
 
-|  |  |
-|-------------|-------------|
-| Nome: | |
-| Dados de entrada: | |
-| Detalhamento: | |
-| Dados de saída: | |
+|                     |                                                 |
+|---------------------|-------------------------------------------------|
+| Nome:               | Realiza a visita                                |
+| Dados de entrada:   | Confirmação da visita e endereço do imóvel      |
+| Detalhamento:       | O hospedeiro visita e conhece a república no horário marcado|
+| Dados de saída:     | Impressões da visita                            |
 
-|  |  |
-|-------------|-------------|
-| Nome: | |
-| Dados de entrada: | |
-| Detalhamento: | |
-| Dados de saída: | |
+|                     ||
+|---------------------|-----------------------------|
+| Nome:               | Atualiza a agenda do proprietário                             |
+| Dados de entrada:   | Horário selecionado pelo hospedeiro                           |
+| Detalhamento:       | Inclusão do horário da visita na agenda do proprietário       |
+| Dados de saída:     | Agenda do proprietário atualizada com a nova visita agendada  |
 
 ***
 ### Diagrama - Negociação
