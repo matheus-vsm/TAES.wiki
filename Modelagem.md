@@ -113,24 +113,24 @@
 #### Detalhamento
 |  |  |
 |-------------|-------------|
-| Nome: | |
-| Dados de entrada: | |
-| Detalhamento: | |
-| Dados de saída: | |
+| Nome: | Apresentar valor de aluguel |
+| Dados de entrada: | Informações sobre o imóvel e condições de aluguel. |
+| Detalhamento: | O Proprietário apresenta ao Hóspede o valor solicitado de aluguel. |
+| Dados de saída: | Valor de aluguel que será considerado pelo Hóspede. |
 
 |  |  |
 |-------------|-------------|
-| Nome: | |
-| Dados de entrada: | |
-| Detalhamento: | |
-| Dados de saída: | |
+| Nome: | Realizar proposta |
+| Dados de entrada: | Valor de aluguel apresentado. |
+| Detalhamento: | Caso o Hóspede não concorde com o valor apresentado, ele sugere um novo valor para o aluguel. |
+| Dados de saída: | Proposta de valor para negociação com o Proprietário. |
 
 |  |  |
 |-------------|-------------|
-| Nome: | |
-| Dados de entrada: | |
-| Detalhamento: | |
-| Dados de saída: | |
+| Nome: | Realizar contraproposta |
+| Dados de entrada: | Proposta inicial do Proprietário e proposta subsequente do Hóspede. |
+| Detalhamento: | O Proprietário, após receber a proposta do Hóspede, decide se aceita ou se apresenta uma contraproposta. |
+| Dados de saída: | Contraproposta do Proprietário enviada ao Hóspede. |
 
 
 ***
