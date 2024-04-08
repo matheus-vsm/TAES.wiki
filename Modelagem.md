@@ -12,23 +12,23 @@
 |  |  |
 |-------------|-------------|
 | Nome: | Seleciona Instituição pelo mapa |
-| Dados de entrada: | .|
-| Detalhamento: | .|
-| Dados de saída: | .|
+| Dados de entrada: | Acesso ao mapa pelo aplicativo. |
+| Detalhamento: | O usuário acessa o mapa interativo no aplicativo e pesquisa a sua instituição. |
+| Dados de saída: | Retorna a instituição selecionada.|
 
 |  |  |
 |-------------|-------------|
-| Nome: | Seleciona Instituição pelo mapa |
-| Dados de entrada: | .|
-| Detalhamento: | .|
-| Dados de saída: | .|
+| Nome: | Verifica Repúblicas próximas |
+| Dados de entrada: | Instituição selecionada pelo Hóspede. |
+| Detalhamento: | O sistema ou o usuário verifica a lista de repúblicas próximas à instituição selecionada e determina as opções disponíveis para escolha.|
+| Dados de saída: | Lista de repúblicas próximas à instituição.|
 
 |  |  |
 |-------------|-------------|
-| Nome: | Seleciona Instituição pelo mapa |
-| Dados de entrada: | .|
-| Detalhamento: | .|
-| Dados de saída: | .|
+| Nome: | Seleciona República adequada |
+| Dados de entrada: | Opções de repúblicas disponíveis. |
+| Detalhamento: | O usuário analisa as opções de repúblicas disponíveis, considerando fatores como localização, preço, avaliações e disponibilidade, para então escolher a mais adequada às suas necessidades. |
+| Dados de saída: | República escolhida. |
 
 ***
 
