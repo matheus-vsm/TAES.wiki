@@ -1,6 +1,5 @@
 # Diagrama As Is
-![Modelagem As Is (1)](https://github.com/matheus-vsm/UniHouse/assets/81196224/bf18cdd7-5577-456e-940d-1070e91486a3)
-
+![AS IS](https://github.com/matheus-vsm/UniHouse/assets/65474084/2570b736-5eb7-4676-ae7c-6e3909dc9d73)
 
 # To Be
 ![To Be -  - Página 1 (1)](https://github.com/matheus-vsm/UniHouse/assets/93658010/2ba12f26-440e-4456-bfc8-8e9606d7f6c7)
