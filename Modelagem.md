@@ -16,12 +16,12 @@
 | Detalhamento: | O processo pelo qual o proprietário insere as informações do imóvel no sistema. Sendo o preenchimento de um formulário online e o upload de imagens. |
 | Dados de saída: | Imóvel cadastrado no sistema, pronto para ser avaliado. |
 
-|  |  |
-|-------------|-------------|
-| Nome: | |
-| Dados de entrada: | |
-| Detalhamento: | |
-| Dados de saída: | |
+|                     |                                              |
+|---------------------|-------------------------------------------|
+| Nome:               | Avalia Imóvel Cadastrado                               |
+| Dados de entrada:   | Imóvel cadastrado com informações e imagens            |
+| Detalhamento:       | Uma análise crítica do imóvel é feita para determinar se ele atende aos padrões e requisitos do serviço. Envolve a verificação de qualidade, segurança, localização e adequação do preço.                   |
+| Dados de saída:     | Decisão de aprovação ou reprovação do imóvel, junto com feedback           |
 
 |  |  |
 |-------------|-------------|
