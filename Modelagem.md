@@ -52,21 +52,21 @@
 #### Detalhamento
 |  |  |
 |-------------|-------------|
-| Nome: | Seleciona Instituição pelo mapa |
+| Nome: | Seleciona Instituição pelo Mapa |
 | Dados de entrada: | Acesso ao mapa pelo aplicativo. |
 | Detalhamento: | O usuário acessa o mapa interativo no aplicativo e pesquisa a sua instituição. |
 | Dados de saída: | Retorna a instituição selecionada.|
 
 |  |  |
 |-------------|-------------|
-| Nome: | Verifica Repúblicas próximas |
+| Nome: | Verifica Repúblicas Próximas |
 | Dados de entrada: | Instituição selecionada pelo Hóspede. |
 | Detalhamento: | O sistema ou o usuário verifica a lista de repúblicas próximas à instituição selecionada e determina as opções disponíveis para escolha.|
 | Dados de saída: | Lista de repúblicas próximas à instituição.|
 
 |  |  |
 |-------------|-------------|
-| Nome: | Seleciona República adequada |
+| Nome: | Seleciona República Adequada |
 | Dados de entrada: | Opções de repúblicas disponíveis. |
 | Detalhamento: | O usuário analisa as opções de repúblicas disponíveis, considerando fatores como localização, preço, avaliações e disponibilidade, para então escolher a mais adequada às suas necessidades. |
 | Dados de saída: | República escolhida. |
@@ -113,24 +113,24 @@
 #### Detalhamento
 |  |  |
 |-------------|-------------|
-| Nome: | Apresentar valor de aluguel |
+| Nome: | Apresentar Valor de Aluguel |
 | Dados de entrada: | Informações sobre o imóvel e condições de aluguel. |
 | Detalhamento: | O Proprietário apresenta ao Hóspede o valor solicitado de aluguel. |
 | Dados de saída: | Valor de aluguel que será considerado pelo Hóspede. |
 
 |  |  |
 |-------------|-------------|
-| Nome: | Realizar proposta |
+| Nome: | Realizar Proposta |
 | Dados de entrada: | Valor de aluguel apresentado. |
 | Detalhamento: | Caso o Hóspede não concorde com o valor apresentado, ele sugere um novo valor para o aluguel. |
 | Dados de saída: | Proposta de valor para negociação com o Proprietário. |
 
 |  |  |
 |-------------|-------------|
-| Nome: | Realizar contraproposta |
+| Nome: | Realizar Contra-Proposta |
 | Dados de entrada: | Proposta inicial do Proprietário e proposta subsequente do Hóspede. |
-| Detalhamento: | O Proprietário, após receber a proposta do Hóspede, decide se aceita ou se apresenta uma contraproposta. |
-| Dados de saída: | Contraproposta do Proprietário enviada ao Hóspede. |
+| Detalhamento: | O Proprietário, após receber a proposta do Hóspede, decide se aceita ou se apresenta uma contra-proposta. |
+| Dados de saída: | Contra-proposta do Proprietário enviada ao Hóspede. |
 
 
 ***
@@ -142,35 +142,35 @@
 #### Detalhamento
 |  |  |
 |-------------|-------------|
-| Nome: | Escolhe forma de pagamento |
+| Nome: | Escolhe Forma de Pagamento |
 | Dados de entrada: | Opções disponíveis de pagamento. |
 | Detalhamento: | O usuário seleciona a forma de pagamento para o aluguel dentre as opções fornecidas pelo sistema. |
 | Dados de saída: | Forma de pagamento escolhida pelo usuário. |
 
 |  |  |
 |-------------|-------------|
-| Nome: | Solicita dados |
+| Nome: | Solicita Dados |
 | Dados de entrada: | Forma de pagamento escolhida. |
 | Detalhamento: | O sistema solicita ao usuário que insira as informações necessárias para processar o pagamento conforme a forma escolhida. |
 | Dados de saída: | Dados necessários para efetuar o pagamento. |
 
 |  |  |
 |-------------|-------------|
-| Nome: | Insere dados de pagamento |
+| Nome: | Insere Dados de Pagamento |
 | Dados de entrada: | Dados solicitados pelo sistema. |
 | Detalhamento: | O usuário preenche os campos requeridos com as informações de pagamento. |
 | Dados de saída: | Dados de pagamento preenchidos pelo usuário. |
 
 |  |  |
 |-------------|-------------|
-| Nome: | Realiza débito com o banco |
+| Nome: | Realiza Débito com o Banco |
 | Dados de entrada: | Dados de pagamento confirmados pelo usuário. |
 | Detalhamento: | Com as informações fornecidas, o sistema inicia o processo de pagamento junto à instituição financeira responsável. |
 | Dados de saída: | Confirmação de transação bancária iniciada. |
 
 |  |  |
 |-------------|-------------|
-| Nome: | Pagamento aceito |
+| Nome: | Pagamento Aceito |
 | Dados de entrada: | Confirmação da instituição financeira. |
 | Detalhamento: | O sistema aguarda a resposta da instituição financeira. Se o pagamento for bem-sucedido e confirmado pelo banco, o processo é concluído. Se houver um erro ou recusa, o usuário será solicitado a inserir novamente os dados ou escolher outra forma de pagamento. |
 | Dados de saída: | Status do pagamento como aceito ou recusado. |
