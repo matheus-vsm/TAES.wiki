@@ -136,7 +136,8 @@
 ***
 ### Diagrama - Pagamento de Aluguel
 
-![Pagamento de aluguel](https://github.com/matheus-vsm/UniHouse/assets/65474084/68adabee-eaca-4dd0-bdfe-5bc4b7f4e2c2)
+![Pagamento de aluguel drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/1cb82c1e-8ea5-4319-8a65-65dddbd748c4)
+
 
 #### Detalhamento
 |  |  |
