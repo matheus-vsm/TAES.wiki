@@ -108,7 +108,7 @@
 ***
 ### Diagrama - Negociação
 
-![Negociação drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/4d88cc28-fdd2-4ce8-9345-6307fa9ffab1)
+![Negociação drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/714ec3f0-c67c-4504-8824-d2252d04ac01)
 
 #### Detalhamento
 |  |  |
