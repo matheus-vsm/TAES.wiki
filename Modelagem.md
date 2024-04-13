@@ -116,7 +116,7 @@
 | Nome: | Apresentar Valor de Aluguel |
 | Dados de entrada: | Informações sobre o imóvel e condições de aluguel. |
 | Detalhamento: | O Proprietário apresenta ao Hóspede o valor solicitado de aluguel. |
-| Dados de saída: | Valor de aluguel que será considerado pelo Hóspede. |
+| Dados de saída: | Valor de aluguel proposto. |
 
 |  |  |
 |-------------|-------------|
@@ -130,8 +130,28 @@
 | Nome: | Realizar Contra-Proposta |
 | Dados de entrada: | Proposta inicial do Proprietário e proposta subsequente do Hóspede. |
 | Detalhamento: | O Proprietário, após receber a proposta do Hóspede, decide se aceita ou se apresenta uma contra-proposta. |
-| Dados de saída: | Contra-proposta do Proprietário enviada ao Hóspede. |
+| Dados de saída: | Nova proposta ou aceitação da contraproposta. |
 
+|  |  |
+|-------------|-------------|
+| Nome: | Gerar Contrato |
+| Dados de entrada: | Acordo sobre o valor de aluguel. |
+| Detalhamento: | Com base no acordo, o sistema gera um contrato. |
+| Dados de saída: | Contrato de aluguel gerado. |
+
+|  |  |
+|-------------|-------------|
+| Nome: | Assina Contrato |
+| Dados de entrada: | Contrato de aluguel gerado. |
+| Detalhamento: | O hóspede e proprietário revisam e assinam o contrato. |
+| Dados de saída: | Contrato assinado. |
+
+|  |  |
+|-------------|-------------|
+| Nome: | Contrato Assinado |
+| Dados de entrada: | Contrato de aluguel assinado. |
+| Detalhamento: | Atualiza o banco de dados sobre o nivo hospede |
+| Dados de saída: | |
 
 ***
 ### Diagrama - Pagamento de Aluguel
