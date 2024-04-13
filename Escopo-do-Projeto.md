@@ -2,54 +2,36 @@
 
 | ID | Descrição de História | Funcionalidade |
 |----|-----------------------|----------------|
-| H1 | Como proprietário, eu posso verificar as contas pagas pelo hóspede, para realizar uma cobrança caso esteja devendo | Verificar contas do hóspede |
-| H2 | Como proprietário, eu posso alterar informações do meu anúncio e manter atualizado para o hóspede | Alterar informações do anúncio |
-| H3 | Como hóspede, eu posso solicitar extensão do prazo de pagamento, caso haja algum imprevisto | Solicitar extensão do prazo de pagamento |
-| H4 | Como hóspede, eu posso notificar algum problema na residência, para o proprietário resolver | Notificar problemas na residência |  
+| H1 |Como estudante, quero buscar repúblicas próximas à minha instituição de ensino para encontrar um lugar conveniente para morar. | Buscar repúblicas próximas |
+| H2 | Como proprietário, desejo listar minha república no sistema para que estudantes possam encontrá-la facilmente. | Listar república |
+| H3 | Como estudante, quero agendar uma visita a uma república para verificar se atende às minhas necessidades. | Agendar visita a república |
+| H4 | Como estudante, desejo negociar o aluguel de uma república para conseguir o melhor acordo possível. | Negociar aluguel |  
 
-
-## Product Backlog Inicial
+## Backlog Inicial
 | ID | Funcionalidade                 | Prioridade |
 |----|--------------------------------|------------|
 | 1  | Verificar contas do hóspede    | Média      |
 | 2  | Alterar informações do anúncio | Alta       |
 | 3  | Solicitar extensão do prazo de pagamento | Média |
-| 4  | Notificar problemas na residência | Muito Alta |  
-
-
-
+| 4  | Notificar problemas na residência | Muito Alta | 
 
 ## Critérios de Aceite das Histórias
-### H1: Verificação de Contas do Hóspede
-Como proprietário, posso verificar as contas pagas pelo hóspede, para realizar uma cobrança caso esteja devendo.
 
-#### Critérios de Aceitação
-- O proprietário deve ter pelo menos um hóspede com atraso no pagamento para realizar a cobrança.
-- O sistema notificará para o hóspede que foi requisitado o pagamento que deve ser realizado.
+### H1: Verificação de Repúblicas Próximas
+ - O sistema deve permitir que o estudante pesquise repúblicas por localização.
+ - O sistema deve listar repúblicas com base na proximidade da instituição de ensino.
+ - As informações de cada república listada devem incluir preço, comodidades e distância até a instituição.
 
-### H2: Atualização de Informações do Anúncio
-Como proprietário, posso alterar informações do meu anúncio e mantê-las atualizadas para o hóspede.
+### H2: Listagem de República pelo Proprietário
+- O proprietário deve ter a opção de criar um anúncio com detalhes da república, incluindo fotos e regras da casa.
+- O sistema deve permitir que o proprietário atualize as informações do anúncio a qualquer momento.
+- O anúncio deve ser visível para os estudantes assim que for publicado.
 
-#### Critérios de Aceitação
-- O proprietário deve ter permissão para edição das informações do anúncio.
-- O sistema deve validar as alterações realizadas pelo proprietário.
-- O proprietário deve salvar as alterações, as quais ficarão no histórico de alterações do anúncio.
+### H3: Agendamento de Visita
+- O estudante deve poder selecionar datas e horários disponíveis para visitar a república.
+- O sistema deve enviar uma confirmação tanto para o estudante quanto para o proprietário sobre o agendamento da visita.
 
-### H3: Extensão do Prazo de Pagamento
-Como hóspede, posso solicitar extensão do prazo de pagamento, caso haja algum imprevisto.
-
-#### Critérios de Aceitação
-- O hóspede deve possuir uma conta em aberto para solicitar a extensão do prazo.
-- O hóspede deve poder fornecer um motivo para a solicitação de extensão.
-- Deve haver um processo claro e transparente para a análise da solicitação de extensão pelo proprietário.
-- Em caso de aprovação, o sistema deve atualizar automaticamente o prazo de pagamento no perfil do hóspede.
-- Os termos e condições de uma extensão de pagamento, incluindo possíveis taxas ou penalidades, devem ser claramente comunicados ao hóspede.
-
-### H4: Notificação de Problemas na Residência
-Como hóspede, posso notificar algum problema na residência, para o proprietário resolver.
-
-#### Critérios de Aceitação
-- O hóspede deve ter acesso fácil a uma funcionalidade que permita notificar problemas na residência através da plataforma ou aplicativo.
-- O hóspede deve poder incluir detalhes sobre o problema e, se possível, anexar fotos ou vídeos como evidência.
-- Deve haver um sistema de acompanhamento em que o hóspede possa verificar o status da resolução do problema.
-- O hóspede deve ser notificado quando o problema for resolvido ou se houver atualizações significativas sobre a resolução do problema.
+### H4: Negociação de Aluguel
+- O sistema deve permitir a comunicação entre o estudante e o proprietário para negociar o valor do aluguel.
+- Após a negociação, o sistema deve permitir a geração de um contrato digital para ser assinado por ambas as partes.
+- O contrato deve estar em conformidade com as leis locais e ter validade jurídica.
