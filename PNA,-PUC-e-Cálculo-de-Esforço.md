@@ -1,6 +1,6 @@
 ## TABELA PNA E PUC 
 
-![image](https://github.com/matheus-vsm/UniHouse/assets/65474084/461b99a8-b540-463a-8dd0-09a9fb7272a5)
+![image](https://github.com/matheus-vsm/UniHouse/assets/89606222/dd75baaa-db1b-4a29-97c4-d1bfb89fd08b)
 
 
 ## ESPECIFICAÇÃO
