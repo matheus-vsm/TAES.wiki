@@ -29,11 +29,11 @@
 
 | UC                 | Entidades |
 |--------------------|-------------------|
-| Cadastrar Imóvel   | - Entidades envolvidas: Imóvel, lá ficarão os dados cadastrais e imagens |
-| Busca República    | - Devido à interação com os imóveis e os critérios de busca do estudante, necessitando de processamento de informações detalhadas. |
-| Agendar Visita     | - Conecta o inquilino, o proprietário e o sistema de agendamento. |
-| Realizar Negociação | - A negociação envolve o proprietário, o hóspede e o sistema de contratos. |
-| Realizar Pagamento | - O método de pagamento e as políticas de atraso. |
+| Cadastrar Imóvel   | - Envolve o imóvel, lá ficarão os dados cadastrais e imagens |
+| Busca República    | - Manipula a entidade da república, incluindo filtros e parâmetros de busca como entidades separadas. |
+| Agendar Visita     | - Envolve a visita e entidades relacionadas ao calendário e disponibilidade. |
+| Negociação         | - Manipula o contrato de aluguel, além de informações de contato entre o estudante e o proprietário. |
+| Realizar Pagamento | - Trata da transação de pagamento e envolve entidades relacionadas a métodos de pagamento e segurança. |
 
 ### Tipos de manipulação:
 
