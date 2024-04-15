@@ -37,13 +37,14 @@
 
 ### Tipos de manipulação:
 
-| UC                 | Descrição                                                    | Categoria        |
-|--------------------|--------------------------------------------------------------|------------------|
-| Cadastrar Imóvel   | Criar/Cadastrar imóvel no aplicativo                          | Criar            |
-| Busca República    | Ler/buscar repúblicas próximas                               | Ler              |
-| Agendar Visita     | Leitura de horários disponíveis e atualização dos horários de visitas | Ler e atualizar |
-| Realizar Negociação | Leitura de dados dos imóveis, proprietário e hóspede          | Ler              |
-| Realizar Pagamento | Leitura dos dados de pagamento e atualização das vagas disponíveis | Ler e atualizar |
+| UC                | Descrição                                       | Categoria              |
+|--------------------|-------------------------------------------------|------------------------|
+| Cadastrar Imóvel   | Criar/Cadastrar imóvel no aplicativo            | Criar                  |
+| Busca República    | Ler/buscar repúblicas próximas                  | Ler                    |
+| Agendar Visita     | Leitura de horários disponíveis e criação de agendamento | Criar e Ler           |
+| Realizar Negociação| Ler dados dos imóveis, proprietário e hóspede e atualizar termos de negociação | Ler e Atualizar      |
+| Realizar Pagamento | Ler dados de pagamento, criar transações de pagamento e atualizar disponibilidade de vagas | Criar, Ler e Atualizar |
+
 
 
 ## Calculo de Esforço
