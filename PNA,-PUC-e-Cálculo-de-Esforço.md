@@ -29,7 +29,7 @@
 
 | UC                 | Entidades |
 |--------------------|-------------------|
-| Cadastrar Imóvel   | - Há múltiplas entidades envolvidas: o proprietário, o imóvel, e o sistema de cadastro e verificação. |
+| Cadastrar Imóvel   | - Entidades envolvidas: Imóvel, lá ficarão os dados cadastrais e imagens |
 | Busca República    | - Devido à interação com os imóveis e os critérios de busca do estudante, necessitando de processamento de informações detalhadas. |
 | Agendar Visita     | - Conecta o inquilino, o proprietário e o sistema de agendamento. |
 | Realizar Negociação | - A negociação envolve o proprietário, o hóspede e o sistema de contratos. |
