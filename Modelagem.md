@@ -150,7 +150,7 @@
 |-------------|-------------|
 | Nome: | Contrato Assinado |
 | Dados de entrada: | Contrato de aluguel assinado. |
-| Detalhamento: | Atualiza o banco de dados sobre o nivo hospede |
+| Detalhamento: | Atualiza o banco de dados sobre o novo hospede. |
 | Dados de saída: | |
 
 ***
