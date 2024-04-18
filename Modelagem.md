@@ -6,7 +6,7 @@
 
 ### Diagrama - Cadastrar Imóvel
 
-![Cadastrar Imóvel](https://github.com/matheus-vsm/UniHouse/assets/65474084/0ff967c0-6ab9-4157-893e-7bd85a7f2a4a)
+![Cadastrar Imóvel drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/3879c0af-15cb-4088-a0bf-e993a0246048)
 
 #### Detalhamento
 |  |  |
@@ -47,7 +47,7 @@
 ***
 ### Diagrama - Busca República
 
-![Buscar República](https://github.com/matheus-vsm/UniHouse/assets/65474084/d125d5bb-9902-49b7-91d0-0694df163cf2)
+![Buscar República drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/9ed2ccc1-5ff6-45e5-9906-a7ba3d60c35f)
 
 #### Detalhamento
 |  |  |
@@ -74,7 +74,7 @@
 ***
 ### Diagrama - Agendar Visita
 
-![Agendar Visita](https://github.com/matheus-vsm/UniHouse/assets/65474084/18101197-9bdb-4d80-a89d-c9d68790c997)
+![Agendar Visita drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/129e1a51-8313-47b1-8a0f-91888fc7e7d9)
 
 #### Detalhamento
 |                     ||
