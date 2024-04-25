@@ -1,5 +1,5 @@
 
-![Casos de Uso_gp](https://github.com/matheus-vsm/UniHouse/assets/65474084/f90a0565-8ee8-47c7-ab0a-a5f96c524718)
+![Casos de Uso drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/b2b01c13-2faf-4be3-b0fe-8e19db4a5840)
 
 ## Especificação Dos Casos de Usos
 
@@ -27,22 +27,22 @@
 ***
 <br>
 
-| Identificação | CSU02 - Buscar República |
+| Identificação | CSU02 - Buscar Imóvel |
 |-------------|-------------|
-| Função: | Localizar as repúblicas próximas da instituição de ensino referida |
+| Função: | Localizar os imóveis próximos da instituição de ensino referida |
 | Atores: | Hóspede |
 | Prioridade:| Alta |
-| Pré-Condição: | Estar matriculado em uma instituição de ensino para fazer a busca da república |
-| Pós-Condição: | Encontrar e se interessar por uma república próxima de sua instituição |
+| Pré-Condição: | Estar matriculado em uma instituição de ensino para fazer a busca do imóvel |
+| Pós-Condição: | Encontrar e se interessar por um imóvel próximo de sua instituição |
 
 #### Fluxo Principal
     1 - O Hóspede seleciona sua instituição no mapa.
-    2 - É retornado para ele uma lista com as repúblicas mais próximas.
-    3 - O Hóspede seleciona a república mais adequada para ele.
+    2 - É retornado para ele uma lista com os imóveis mais próximas.
+    3 - O Hóspede seleciona o imóvel mais adequada para ele.
 
 #### 1° Caso de Fluxo Alternativo
     1 - O Hóspede seleciona sua instituição no mapa.
-    2 - Não possui nenhuma república próxima.
+    2 - Não possui nenhum imóvel próximo.
 ***
 <br>
 
@@ -51,8 +51,8 @@
 | Função: | Hóspede agenda uma visita no local para verificação |
 | Atores: | Hóspede |
 | Prioridade:| Alta |
-| Pré-Condição: | Ter encontrado uma república de interesse |
-| Pós-Condição: | Ter um dia marcado para visitar essa república |
+| Pré-Condição: | Ter encontrado um imóvel de interesse |
+| Pós-Condição: | Ter um dia marcado para visitar esse imóvel |
 
 #### Fluxo Principal
     1 - O Hóspede consulta o dia e horário disponível.
@@ -68,10 +68,10 @@
 
 | Identificação | CSU04 - Realizar Negociação |
 |-------------|-------------|
-| Função: | Adicionar uma proposta para aluguel da república |
+| Função: | Adicionar uma proposta para aluguel do imóvel |
 | Atores: | Hóspede e Proprietário |
 | Prioridade:| Alta |
-| Pré-Condição: | Ter realizado uma visita na república e ter gostado do local e já ter o interesse de aluga-la |
+| Pré-Condição: | Ter realizado uma visita no imóvel e ter gostado do local e já ter o interesse de aluga-la |
 | Pós-Condição: | Atores terem entrado em um acordo para o pagamento do aluguel |
 
 #### Fluxo Principal
@@ -101,11 +101,11 @@
 
 | Identificação | CSU05 - Realizar Pagamento |
 |-------------|-------------|
-| Função: | Realizar o Pagamento do aluguel da república |
+| Função: | Realizar o Pagamento do aluguel do imóvel |
 | Atores: | Hóspede |
 | Prioridade:| Alta |
 | Pré-Condição: | Ter um valor estabelecido pela negociação |
-| Pós-Condição: | Ter sua república alugada |
+| Pós-Condição: | Ter seu imóvel alugado |
 
 #### Fluxo Principal
     1 - O Hóspede escolhe a forma de pagamento.
