@@ -1,13 +1,13 @@
 # Identificação de Operações Candidatas
-![Serviços Candidatos-Indentifição](https://github.com/matheus-vsm/UniHouse/assets/65474084/ee404cd2-a156-4ee5-8ea3-eeb90ae08d34)
+![Serviços Candidatos-Indentifição](https://github.com/matheus-vsm/UniHouse/assets/65474084/960aad41-0ebc-4022-bcf8-f4ac315dd508)
 
 ***
 # Operações Candidatas a Serviço do Projeto.
-![Serviços Candidatos-Agrupamento](https://github.com/matheus-vsm/UniHouse/assets/65474084/4e085d49-5822-4bd8-9e5b-09f3d3ace6cd)
+![Serviços Candidatos-Agrupamento](https://github.com/matheus-vsm/UniHouse/assets/65474084/93565346-bb61-4593-88e1-941c66ac06f3)
 
 ***
 # Serviços Candidatos do Projeto
-![Serviços Candidatos-Análise](https://github.com/matheus-vsm/UniHouse/assets/65474084/f9ab4c7f-fa2b-4402-965b-8c482108dddd)
+![Serviços Candidatos-Análise](https://github.com/matheus-vsm/UniHouse/assets/65474084/53b5f6b4-9b57-450c-bf41-a1f67b71332b)
 
 ***
 # GAPS
