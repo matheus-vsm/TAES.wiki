@@ -11,17 +11,52 @@
 #### Detalhamento
 |  |  |
 |-------------|-------------|
-| Nome: | Login/Cadastro Hóspede |
-| Dados de entrada: |  Dados para efetuar cadastro/login na plataforma como um Hóspede. |
-| Detalhamento: | Processo pelo qual o hóspede realiza o cadastro/login na plataforma. É necessário preencher os dados que é pedido e também inserir o e-mail universitário, para comprovar que o usuário que está acessando a plataforma, é realmente um aluno. |
-| Dados de saída: | Usuário cadastrado na plataforma como um Hóspede. |
+| Nome: | Acessa a Plataforma |
+| Dados de entrada: | Busca pelo Site em seu navegador. |
+| Detalhamento: | Processo pelo qual o hóspede realiza a pesquisa pelo Site em seu navegador para acessar a plataforma. |
+| Dados de saída: | Hóspede acessando o Site. |
 
 |                     |                                              |
 |---------------------|-------------------------------------------|
-| Nome:               | Avalia Imóvel Cadastrado                               |
-| Dados de entrada:   | Imóvel cadastrado com informações e imagens.            |
-| Detalhamento:       | Uma análise crítica do imóvel é feita para determinar se ele atende aos padrões e requisitos do serviço. Envolve a verificação de qualidade, segurança, localização e adequação do preço.                   |
-| Dados de saída:     | Decisão de aprovação ou reprovação do imóvel, junto com feedback.           |
+| Nome:               | Solicita os dados para login |
+| Dados de entrada:   | E-mail Universitário e senha. |
+| Detalhamento:       | Processo pelo qual o hóspede realiza login na plataforma. |
+| Dados de saída:     | Usuário logado na plataforma. |
+
+|                     |                                              |
+|---------------------|-------------------------------------------|
+| Nome:               | Solicita os dados e e-mail universitário para cadastro |
+| Dados de entrada:   | Nome completo, CPF, E-mail Universitário, senha, CEP, endereço, número de celular. |
+| Detalhamento:       | Processo pelo qual o hóspede realiza cadastro na plataforma. |
+| Dados de saída:     | Processo para o usuário inserir esses dados. |
+
+|                     |                                              |
+|---------------------|-------------------------------------------|
+| Nome:               | Insere dados |
+| Dados de entrada:   | Nome completo, CPF, E-mail Universitário, senha, CEP, endereço, número de celular. |
+| Detalhamento:       | Processo pelo qual o hóspede insere dados para cadastro na plataforma. |
+| Dados de saída:     | Usuário cadastrado na plataforma. |
+
+|                     |                                              |
+|---------------------|-------------------------------------------|
+| Nome:               | Verifica dados e se e-mail universitário existe |
+| Dados de entrada:   | E-mail Universitário. |
+| Detalhamento:       | Processo pelo qual a UniHouse verifica se o e-mail inserido existe como um e-mail aluno da universidade. |
+| Dados de saída:     | Retorna se o e-mail universitário inserido existe ou não. |
+
+|                     |                                              |
+|---------------------|-------------------------------------------|
+| Nome:               | Envia e-mail de verificação de e-mail universitário |
+| Dados de entrada:   | E-mail Universitário existente. |
+| Detalhamento:       | Processo pelo qual a UniHouse envia um E-mail para o E-mail universitário fornecido, para verificação. |
+| Dados de saída:     | E-mail verificado ou não. |
+
+|                     |                                              |
+|---------------------|-------------------------------------------|
+| Nome:               | Usuário Cadastrado |
+| Dados de entrada:   | E-mail Universitário verificado. |
+| Detalhamento:       | Processo pelo qual o Hóspede é cadastrado na plataforma. |
+| Dados de saída:     | Usuário cadastrado na plataforma como um Hóspede. |
 
 ***
 ### Diagrama - Cadastrar Imóvel
@@ -72,17 +107,17 @@
 #### Detalhamento
 |  |  |
 |-------------|-------------|
-| Nome: | Cadastro Horário Visita |
-| Dados de entrada: |  Dados para preencher agenda de visita. |
+| Nome: | Insere datas e horários disponíveis para agendamento de visita |
+| Dados de entrada: | Proprietário com seu imóvel cadastrado na plataforma. |
 | Detalhamento: | Processo pelo qual o proprietário preenche na plataforma, suas datas e horários que estão disponíveis para o hóspede agendar uma visita no seu imóvel. |
 | Dados de saída: | Agenda de visita preenchida. |
 
 |                     |                                              |
 |---------------------|-------------------------------------------|
-| Nome:               | Avalia Imóvel Cadastrado                               |
-| Dados de entrada:   | Imóvel cadastrado com informações e imagens.            |
-| Detalhamento:       | Uma análise crítica do imóvel é feita para determinar se ele atende aos padrões e requisitos do serviço. Envolve a verificação de qualidade, segurança, localização e adequação do preço.                   |
-| Dados de saída:     | Decisão de aprovação ou reprovação do imóvel, junto com feedback.           |
+| Nome:               | Armazena dados inseridos para retornar quando um hóspede quiser agendar visita no local |
+| Dados de entrada:   | Dados fornecidos pelo proprietário |
+| Detalhamento:       | Processo pelo qual a UniHouse armazena os dados preenchidos pelo proprietário |
+| Dados de saída:     | Agenda de Visita Preenchida |
 
 ***
 ### Diagrama - Buscar imóvel
