@@ -4,9 +4,29 @@
 ***
 # Diagramas - To Be
 
+### Diagrama - Login/Cadastro Hóspede
+
+![TO BEs-Login_Cadastro Hóspede drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/20741b98-912e-4db8-9234-20190e88d665)
+
+#### Detalhamento
+|  |  |
+|-------------|-------------|
+| Nome: | Login/Cadastro Hóspede |
+| Dados de entrada: |  Dados para efetuar cadastro/login na plataforma como um Hóspede. |
+| Detalhamento: | Processo pelo qual o hóspede realiza o cadastro/login na plataforma. É necessário preencher os dados que é pedido e também inserir o e-mail universitário, para comprovar que o usuário que está acessando a plataforma, é realmente um aluno. |
+| Dados de saída: | Usuário cadastrado na plataforma como um Hóspede. |
+
+|                     |                                              |
+|---------------------|-------------------------------------------|
+| Nome:               | Avalia Imóvel Cadastrado                               |
+| Dados de entrada:   | Imóvel cadastrado com informações e imagens.            |
+| Detalhamento:       | Uma análise crítica do imóvel é feita para determinar se ele atende aos padrões e requisitos do serviço. Envolve a verificação de qualidade, segurança, localização e adequação do preço.                   |
+| Dados de saída:     | Decisão de aprovação ou reprovação do imóvel, junto com feedback.           |
+
+***
 ### Diagrama - Cadastrar Imóvel
 
-![Cadastrar Imóvel drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/3879c0af-15cb-4088-a0bf-e993a0246048)
+![TO BEs-Cadastrar Imóvel drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/17d013c8-a251-4008-ab0d-e0845eb0e964)
 
 #### Detalhamento
 |  |  |
@@ -45,36 +65,56 @@
 | Dados de saída:     | |
 
 ***
-### Diagrama - Busca República
+### Diagrama - Cadastro Horário Visita
 
-![Buscar República drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/9ed2ccc1-5ff6-45e5-9906-a7ba3d60c35f)
+![TO BEs-Cadastro Horário Visita drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/2bdcc503-b5b6-4e47-89b7-d6a76b41fd64)
+
+#### Detalhamento
+|  |  |
+|-------------|-------------|
+| Nome: | Cadastro Horário Visita |
+| Dados de entrada: |  Dados para preencher agenda de visita. |
+| Detalhamento: | Processo pelo qual o proprietário preenche na plataforma, suas datas e horários que estão disponíveis para o hóspede agendar uma visita no seu imóvel. |
+| Dados de saída: | Agenda de visita preenchida. |
+
+|                     |                                              |
+|---------------------|-------------------------------------------|
+| Nome:               | Avalia Imóvel Cadastrado                               |
+| Dados de entrada:   | Imóvel cadastrado com informações e imagens.            |
+| Detalhamento:       | Uma análise crítica do imóvel é feita para determinar se ele atende aos padrões e requisitos do serviço. Envolve a verificação de qualidade, segurança, localização e adequação do preço.                   |
+| Dados de saída:     | Decisão de aprovação ou reprovação do imóvel, junto com feedback.           |
+
+***
+### Diagrama - Buscar imóvel
+
+![TO BEs-Buscar Imóvel drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/b5ed69cf-43c7-4fc0-b3d2-19df593e2e04)
 
 #### Detalhamento
 |  |  |
 |-------------|-------------|
 | Nome: | Seleciona Instituição pelo Mapa |
 | Dados de entrada: | Acesso ao mapa pelo aplicativo. |
-| Detalhamento: | O usuário acessa o mapa interativo no aplicativo e pesquisa a sua instituição. |
+| Detalhamento: | O usuário acessa o mapa interativo no aplicativo e pesquisa a sua instituição para encontrar os imóveis próximos. |
 | Dados de saída: | Retorna a instituição selecionada.|
 
 |  |  |
 |-------------|-------------|
-| Nome: | Verifica Repúblicas Próximas |
+| Nome: | Verifica Imóveis Próximas |
 | Dados de entrada: | Instituição selecionada pelo Hóspede. |
-| Detalhamento: | O sistema ou o usuário verifica a lista de repúblicas próximas à instituição selecionada e determina as opções disponíveis para escolha.|
-| Dados de saída: | Lista de repúblicas próximas à instituição.|
+| Detalhamento: | O sistema ou o usuário verifica a lista de Imóveis próximos à inst ituição selecionada e determina as opções disponíveis para escolha.|
+| Dados de saída: | Lista de Imóveis próximos à instituição.|
 
 |  |  |
 |-------------|-------------|
-| Nome: | Seleciona República Adequada |
-| Dados de entrada: | Opções de repúblicas disponíveis. |
-| Detalhamento: | O usuário analisa as opções de repúblicas disponíveis, considerando fatores como localização, preço, avaliações e disponibilidade, para então escolher a mais adequada às suas necessidades. |
-| Dados de saída: | República escolhida. |
+| Nome: | Seleciona Imóveis Adequada |
+| Dados de entrada: | Opções de Imóveis disponíveis. |
+| Detalhamento: | O usuário analisa as opções de Imóveis disponíveis, considerando fatores como localização, preço, avaliações e disponibilidade, para então escolher a mais adequada às suas necessidades. |
+| Dados de saída: | Imóvel escolhida. |
 
 ***
 ### Diagrama - Agendar Visita
 
-![Agendar Visita drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/129e1a51-8313-47b1-8a0f-91888fc7e7d9)
+![TO BEs-Agendar Visita drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/927e1cf8-4251-41d6-87f4-80df2f576da1)
 
 #### Detalhamento
 |                     ||
@@ -88,14 +128,14 @@
 |---------------------|----------------------------------------|
 | Nome:               | Seleciona algum horário disponível na agenda                   |
 | Dados de entrada:   | Agenda com horários disponíveis                               |
-| Detalhamento:       | O hóspede escolhe e reserva um horário da tabela de disponibilidade para visitar o imóvel|
+| Detalhamento:       | O hóspede escolhe e reserva um horário da tabela de disponibilidade para visitar o imóvel |
 | Dados de saída:     | Horário reservado para a visita                               |
 
 |                     |                                                 |
 |---------------------|-------------------------------------------------|
 | Nome:               | Realiza a visita                                |
 | Dados de entrada:   | Confirmação da visita e endereço do imóvel      |
-| Detalhamento:       | O hospedeiro visita e conhece a república no horário marcado|
+| Detalhamento:       | O hospedeiro visita e conhece a república no horário marcado |
 | Dados de saída:     | Impressões da visita                            |
 
 |                     ||
@@ -108,7 +148,7 @@
 ***
 ### Diagrama - Negociação
 
-![Negociação drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/714ec3f0-c67c-4504-8824-d2252d04ac01)
+![TO BEs-Negociação drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/6a532901-f76a-451a-b5e7-54cb0e34d9ec)
 
 #### Detalhamento
 |  |  |
@@ -156,8 +196,7 @@
 ***
 ### Diagrama - Pagamento de Aluguel
 
-![Pagamento de aluguel drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/1cb82c1e-8ea5-4319-8a65-65dddbd748c4)
-
+![TO BEs-Pagamento de Aluguel drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/544bc16c-e4f3-4cd6-9f74-1324c09e58df)
 
 #### Detalhamento
 |  |  |
