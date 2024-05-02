@@ -11,11 +11,12 @@
 
 ***
 # GAPS
-| Serviço Candidato | Operação Candidata | Gap Existente | Cenário de Reuso | Ação |
-|-------------------|--------------------|---------------|------------------|------|
-| Agendar Visita    | Marcar agendamento | Integração com sistemas de calendário modernos | Reutilizar sistema de agendamento existente com melhorias | Adaptar e reutilizar com melhorias para integração |
-| Pagamento         | Realizar débito    | Sistema atual não processa todos os métodos de pagamento | Nenhum | Desenvolver para incluir suporte a múltiplos gateways de pagamento |
-| Validar Imóvel    | Realizar pré-análise | Validacão superficial sem verificações aprofundadas | Nenhum | Desenvolver um sistema de validação mais rigoroso com IA |
-| Negociação        | Gerar contrato     | Incompatibilidade do formato de contrato com exigências legais | Nenhum | Desenvolver módulo de contratos dinâmicos que suporte customizações |
-| Cadastrar Imóvel  | Cadastrar imóvel   | Nenhum | Operação parcialmente realizada por aplicação legada CRM | Adaptar e reutilizar com melhorias para suportar novas características |
-| Buscar República  | Buscar República   | Dados de busca incompatíveis com requisitos de filtragem e personalização | Nenhum | Desenvolver um sistema de busca avançado com filtros personalizados |
+| Serviço Candidato | Operação Candidata | Gap Existente                               | Cenário de Reuso                               | Ação                                                  |
+|-------------------|--------------------|---------------------------------------------|------------------------------------------------|-------------------------------------------------------|
+| Agendar Visita    | Marcar agendamento | Falta de integração com sistemas modernos de calendário. | Reutilizar bibliotecas open-source como FullCalendar para agendamento. | Adaptar e integrar o FullCalendar para uma interface de agendamento customizada. |
+| Pagamento         | Realizar débito    | Falta de suporte para múltiplos gateways de pagamento.     | Integração de plataformas como Stripe ou PayPal que oferecem APIs robustas para pagamentos. | Integrar APIs de Stripe para suportar múltiplos métodos de pagamento e segurança aprimorada. |
+| Validar Imóvel    | Realizar pré-análise | Validação superficial sem verificações profundas.          | Utilização de APIs de inteligência artificial para análise de propriedades, como a API da Zillow. | Implementar a API da Zillow para validação detalhada de informações do imóvel. |
+| Negociação        | Gerar contrato     | Incompatibilidade do formato de contrato com exigências legais. | Utilização de plataformas de geração de documentos como DocuSign para criação de contratos. | Desenvolver um módulo que integre DocuSign para personalização e geração legal de contratos. |
+| Cadastrar Imóvel  | Cadastrar imóvel   | Nenhuma issue significativa identificada.                  | Utilização de formulários web dinâmicos e APIs de armazenamento como Firebase para cadastro. | Implementar formulários dinâmicos com validação em tempo real usando Firebase para gerenciamento de dados. |
+| Buscar República  | Buscar República   | Dados de busca incompatíveis com novos sistemas.            | Desenvolvimento de funcionalidades de busca utilizando Elasticsearch para filtros avançados. | Criar uma interface de busca com Elasticsearch para melhor filtragem e personalização de resultados. |
+
