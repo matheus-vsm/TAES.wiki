@@ -1,13 +1,14 @@
 ### Sprints
-![image](https://github.com/matheus-vsm/UniHouse/assets/65474084/18679532-ded1-4bf8-b4b3-d094ebec6c75)
+![image](https://github.com/matheus-vsm/UniHouse/assets/65474084/948cdf37-3be5-4153-9020-ad0c1414b517)
 
 ***
 ### Diagrama de Gantt
-![image](https://github.com/matheus-vsm/UniHouse/assets/65474084/cec4586b-f65c-485d-baa6-eb82e29bb0e4)
+![image](https://github.com/matheus-vsm/UniHouse/assets/65474084/3b233e85-39c4-4e80-bf1b-021f605b360f)
 
 ***
 ### Recursos
-![image](https://github.com/matheus-vsm/UniHouse/assets/65474084/c93b856b-b708-4cc2-9b01-1114966e5d77)
+![image](https://github.com/matheus-vsm/UniHouse/assets/65474084/3a54f9ed-6e52-416a-bbbe-479398c65ead)
+
 
 
 
