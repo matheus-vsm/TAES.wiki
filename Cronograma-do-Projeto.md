@@ -7,7 +7,7 @@
 
 ***
 ### Recursos
-![image](https://github.com/matheus-vsm/UniHouse/assets/65474084/875c9b06-af21-4a2f-8ff8-18e768cacd02)
+![image](https://github.com/matheus-vsm/UniHouse/assets/65474084/c93b856b-b708-4cc2-9b01-1114966e5d77)
 
 
 
