@@ -1,5 +1,5 @@
 ### Sprints
-![image](https://github.com/matheus-vsm/UniHouse/assets/65474084/948cdf37-3be5-4153-9020-ad0c1414b517)
+![image](https://github.com/matheus-vsm/UniHouse/assets/65474084/e8dfd623-c3e7-4b06-99f5-e117de971362)
 
 ***
 ### Diagrama de Gantt
