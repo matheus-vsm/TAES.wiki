@@ -50,6 +50,6 @@
 ## Calculo de Esforço
 
 * Esforço Total: 640 horas
-* Custo Total: $44.800,00
+* Custo Total: R$44.800,00
 * Prazo (dias úteis): 16 dias úteis
 * Isso leva em consideração uma equipe de 5 membros trabalhando 8 horas por dia e um valor de 70$ por hora de trabalho.
