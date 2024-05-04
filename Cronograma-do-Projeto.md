@@ -3,7 +3,7 @@
 
 ***
 ### Diagrama de Gantt
-![image](https://github.com/matheus-vsm/UniHouse/assets/65474084/3b233e85-39c4-4e80-bf1b-021f605b360f)
+![image](https://github.com/matheus-vsm/UniHouse/assets/65474084/7361ddcd-7665-4e43-bc35-960ec51917ff)
 
 ***
 ### Recursos
