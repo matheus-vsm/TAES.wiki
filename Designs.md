@@ -1,9 +1,11 @@
 # Esquemas de Mensagens dos Serviços
-![Serviços Candidatos-Mensagem drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/1c8d4ff3-902c-4eb5-b149-46b92ca7de60)
+![menssagem](https://github.com/matheus-vsm/UniHouse/assets/165744550/827c554c-6ebf-45f8-b419-aa0c8a538c04)
+
 
 ***
 # Interfaces dos Serviços
-![Serviços Candidatos-Interface drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/e0f1250e-962f-4880-bf90-c40f141e09c2)
+![image](https://github.com/matheus-vsm/UniHouse/assets/165744550/4dcefec1-12b2-4849-bc89-39028b12e184)
+
 
 ***
 # Políticas e SLA's das Operações dos Serviços
