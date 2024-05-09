@@ -38,6 +38,7 @@
 - **Monitoramento e Relatórios:** O desempenho e a disponibilidade de cada serviço serão monitorados continuamente. Relatórios serão gerados mensalmente e revisados para garantir a conformidade com os SLAs.
 - **Penalidades por Não Conformidade:** Em caso de não cumprimento dos SLAs estabelecidos, penalidades podem incluir créditos para o serviço ou descontos em renovações, dependendo da severidade e do impacto do descumprimento.
 - **Revisão e Ajuste dos SLAs:** Os SLAs serão revisados anualmente ou conforme necessário para refletir as mudanças na tecnologia, demandas do mercado e feedback dos usuários.
+- **Permissão de alteração:** Apenas os admins devem ter a permissão para alterar móveis e configurações avançadas. Os proprietários podem modificar apenas os próprios anúncios de imóveis.
 
 
 
