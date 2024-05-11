@@ -44,5 +44,18 @@
 
 ***
 # Diagramas UML (Classe) dos Serviços
-![uml](https://github.com/matheus-vsm/UniHouse/assets/65474084/140dc992-ff7d-47d5-a9db-32f7fd064b64)
+## Diagrama Serviço Validar Imóvel
+![Serviços Candidatos-Classe Validar imovel drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/1dd03558-c59f-4369-b4c4-7357d7130e9f)
+
+## Diagrama Serviço Imóvel
+![Serviços Candidatos-Classe Imóvel drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/31371f3c-c5d3-4a22-abfc-6fff2b9b356b)
+
+## Diagrama Serviço Agendar Visita
+![Serviços Candidatos-Classe Agendar Visita drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/f601f38d-6de2-4e90-9a75-258f8d6bde17)
+
+## Diagrama Serviço Negociação
+![Serviços Candidatos-Classe Negociação drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/111eaf56-18b0-4860-a5f7-24ab6231ba3f)
+
+## Diagrama Serviço Pagamento
+![Serviços Candidatos-Classe Pagamento drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/3918be18-eb9d-4efa-8836-f2a721d6ca80)
 
