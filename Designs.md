@@ -7,36 +7,64 @@
 
 ***
 # Políticas e SLA's das Operações dos Serviços
-### 1. Serviço de Busca de Imóveis
-- **Objetivo:** Fornecer uma resposta rápida e confiável para buscas de imóveis.
-- **Desempenho:** O tempo de resposta para a busca de imóveis não deve exceder 3 segundos em 95% das requisições.
-- **Disponibilidade:** 99.5% uptime mensal, excluindo janelas de manutenção programada.
 
-### 2. Serviço de Cadastro de Imóveis
-- **Objetivo:** Permitir o cadastro eficiente e seguro de novos imóveis no sistema.
-- **Desempenho:** O processo de cadastro deve completar-se em menos de 5 segundos para 90% das operações.
-- **Disponibilidade:** 99% uptime mensal.
+## 1. Validar Imóvel
 
-### 3. Serviço de Agendamento de Visitas
-- **Objetivo:** Facilitar o agendamento de visitas de forma eficiente e flexível.
-- **Desempenho:** Confirmação de agendamento deve ser processada dentro de 2 segundos em 95% das requisições.
-- **Disponibilidade:** 99.5% uptime mensal.
+- **Política**: Os imóveis devem atender a critérios específicos para serem listados. Verificações incluem documentos e inspeções físicas.
+- **SLA**: Resposta de validação dentro de 2 dias úteis após o envio completo dos dados do imóvel.
+- **Disponibilidade**: 99.5% durante o horário comercial.
+- **Tempo de resposta**: Resposta em até 72 horas para completar a validação.
 
-### 4. Serviço de Pagamento
-- **Objetivo:** Garantir a segurança e a confiabilidade nas transações de pagamento.
-- **Desempenho:** Transações de pagamento devem ser processadas em menos de 4 segundos para 99% das transações.
-- **Disponibilidade:** 99.9% uptime mensal, dada a alta criticidade das operações financeiras.
+## 2. Cadastrar Imóvel
 
-### 5. Serviço de Negociação de Aluguel
-- **Objetivo:** Oferecer um canal de comunicação eficaz e confiável para negociações de aluguel.
-- **Desempenho:** Mensagens dentro da plataforma de negociação devem ser entregues em menos de 1 segundo em 99% das interações.
-- **Disponibilidade:** 99.5% uptime mensal.
+- **Política**: Os proprietários devem fornecer detalhes completos do imóvel, incluindo fotos, preços e disponibilidade.
+- **SLA**: Listagem do imóvel disponível dentro de 1 dia útil após a validação.
+- **Disponibilidade**: 99.0% mensal.
+- **Tempo de resposta**: Propriedade listada dentro de 24 horas após validação.
 
-### Políticas de SLA
-- **Monitoramento e Relatórios:** O desempenho e a disponibilidade de cada serviço serão monitorados continuamente. Relatórios serão gerados mensalmente e revisados para garantir a conformidade com os SLAs.
-- **Penalidades por Não Conformidade:** Em caso de não cumprimento dos SLAs estabelecidos, penalidades podem incluir créditos para o serviço ou descontos em renovações, dependendo da severidade e do impacto do descumprimento.
-- **Revisão e Ajuste dos SLAs:** Os SLAs serão revisados anualmente ou conforme necessário para refletir as mudanças na tecnologia, demandas do mercado e feedback dos usuários.
-- **Permissão de alteração:** Apenas os admins devem ter a permissão para alterar móveis e configurações avançadas. Os proprietários podem modificar apenas os próprios anúncios de imóveis.
+## 3. Atualizar Perfil Imóvel
+
+- **Política**: Atualizações nas listagens de imóveis devem manter a precisão das informações.
+- **SLA**: Atualizações processadas e refletidas na listagem dentro de 2 horas após a submissão.
+- **Permissão de atualização:** Apenas os admins devem ter a permissão para alterar móveis e configurações avançadas. Os proprietários podem modificar apenas os próprios anúncios de imóveis.
+- **Disponibilidade**: 99.0% mensal.
+- **Tempo de resposta**: Atualizações refletidas em até 2 horas.
+
+## 4. Buscar Imóvel
+
+- **Política**: A busca por imóveis deve permitir filtros baseados em localização, preço, tipo, entre outros.
+- **SLA**: Resultados da busca devem ser carregados em até 5 segundos em condições normais de operação.
+- **Disponibilidade**: 99.99% mensal.
+- **Tempo de resposta**: Resultados de busca disponíveis em até 5 segundos.
+
+## 5. Agendar Visita
+
+- **Política**: Visitas aos imóveis devem ser agendadas em horários convenientes para ambos, gestores e inquilinos.
+- **SLA**: Confirmação do agendamento da visita dentro de 1 hora do pedido.
+- **Disponibilidade**: 95.0% durante o horário comercial.
+- **Tempo de resposta**: Confirmação do agendamento em até 1 hora.
+
+## 6. Escolher Forma de Pagamento
+
+- **Política**: Devem ser fornecidas opções de pagamento seguras e diversificadas.
+- **SLA**: Confirmação do processamento do pagamento dentro de 10 minutos após a submissão da transação.
+- **Disponibilidade**: 99.99% mensal.
+- **Tempo de resposta**: Processamento de pagamento em até 10 minutos.
+
+## 7. Realizar Propostas
+
+- **Política**: A criação de propostas deve ser facilitada por meio de uma plataforma digital de negociação segura e transparente.
+- **SLA**: Notificações sobre atualizações de status da proposta devem ser enviadas dentro de 30 minutos após qualquer alteração.
+- **Disponibilidade**: 99.9% durante o horário comercial.
+- **Tempo de resposta**: Notificações sobre propostas enviadas em até 30 minutos.
+
+## 8. Realizar Contra-proposta
+
+- **Política**: Contra-propostas devem ser claramente comunicadas e documentadas no sistema para garantir transparência.
+- **SLA**: Contra-propostas devem ser entregues ao proponente original dentro de 1 dia útil.
+- **Disponibilidade**: 99.9% durante o horário comercial.
+- **Tempo de resposta**: Entrega de contra-propostas em até 1 dia útil.
+
 
 
 
