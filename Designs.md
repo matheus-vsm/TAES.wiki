@@ -1,11 +1,9 @@
 # Esquemas de Mensagens dos Serviços
 ![menssagem](https://github.com/matheus-vsm/UniHouse/assets/165744550/827c554c-6ebf-45f8-b419-aa0c8a538c04)
 
-
 ***
 # Interfaces dos Serviços
-![image](https://github.com/matheus-vsm/UniHouse/assets/165744550/4dcefec1-12b2-4849-bc89-39028b12e184)
-
+![Serviços Candidatos-Interface drawio](https://github.com/matheus-vsm/UniHouse/assets/81196224/5a053a2a-4ca5-4dee-ae1e-050118f562b9)
 
 ***
 # Políticas e SLA's das Operações dos Serviços
