@@ -14,5 +14,3 @@
 | Número de Agendamentos de Visitas | Total de visitas agendadas através da plataforma.                                          | Reflete o uso e a confiança dos usuários no serviço de agendamento.                               |
 | Taxa de Retenção de Usuários   | Percentual de usuários que continuam usando a plataforma após o primeiro mês.             | Mede a satisfação e a experiência do usuário com a plataforma.                                    |
 | Tempo Médio para Alugar um Imóvel | Tempo médio desde a listagem do imóvel até o fechamento do contrato de aluguel.             | Avalia a eficiência da plataforma em promover imóveis e facilitar negociações rápidas.            |
-
-Estas métricas e estratégias de monitoramento ajudam a garantir que o serviço de agendamento funcione corretamente e que o projeto, como um todo, esteja atingindo seus objetivos de negócio, proporcionando valor tanto para os estudantes quanto para os proprietários.
